@@ -55,7 +55,7 @@ export function roundupDoc(data: RoundupData): MdDoc {
       ...after.map((s) => a.section(s, seg)),
       data.comparisonTable && `${h(2, "Compared Side by Side")}\n\n${a.comparison(data.comparisonTable, "Product")}`,
       [h(2, "Common Mistakes to Avoid"), ...data.mistakes.map((m) => `${h(3, m.heading)}\n\n${esc(m.body)}`)].join("\n\n"),
-      a.faq(data.faq),
+      a.faq(data.faq, seg.faq),
       a.bottomLine(data.bottomLine),
     ],
     related: [

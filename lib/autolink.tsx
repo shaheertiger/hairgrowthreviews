@@ -99,12 +99,12 @@ const rules: Rule[] = [
   { pattern: "ginger shampoos?", targets: ["/best-ginger-shampoo"] },
   { pattern: "rice water shampoos?|rice water", targets: ["/best-rice-water-shampoo"] },
   { pattern: "aloe vera(?: gel)?", targets: ["/best-aloe-vera-gel-for-hair"] },
-  { pattern: "(?:extra virgin )?olive oil", targets: ["/is-olive-oil-good-for-your-hair", "/best-olive-oil-for-hair"] },
-  { pattern: "tea tree(?: oil)?", targets: ["/does-tea-tree-oil-help-hair-growth", "/best-tea-tree-oil-for-hair"] },
+  { pattern: "(?:extra virgin )?olive oil", targets: ["/best-olive-oil-for-hair", "/is-olive-oil-good-for-your-hair"] },
+  { pattern: "tea tree(?: oil)?", targets: ["/best-tea-tree-oil-for-hair", "/does-tea-tree-oil-help-hair-growth"] },
   { pattern: "jojoba oil", targets: ["/best-jojoba-oil-for-hair"] },
   { pattern: "collagen", targets: ["/best-collagen-for-hair-growth", "/does-collagen-help-hair-growth"] },
-  { pattern: "ferritin|iron deficiency|low iron", targets: ["/can-low-iron-cause-hair-loss", "/best-iron-supplement-for-hair-loss"] },
-  { pattern: "vitamin d deficiency|low vitamin d", targets: ["/can-vitamin-d-deficiency-cause-hair-loss", "/best-vitamin-d-supplement-for-hair-loss"] },
+  { pattern: "ferritin|iron deficiency|low iron", targets: ["/best-iron-supplement-for-hair-loss", "/can-low-iron-cause-hair-loss"] },
+  { pattern: "vitamin d deficiency|low vitamin d", targets: ["/best-vitamin-d-supplement-for-hair-loss", "/can-vitamin-d-deficiency-cause-hair-loss"] },
   { pattern: "vitamin d3?", targets: ["/best-vitamin-d-supplement-for-hair-loss", "/can-vitamin-d-deficiency-cause-hair-loss", "/how-much-vitamin-d-should-i-take-for-hair-loss"] },
   { pattern: "hair (?:growth )?(?:vitamins|supplements?)", targets: ["/best-hair-growth-vitamins", "/find-a-treatment/supplements"] },
   { pattern: "red light therapy|red light (?:caps?|devices?|helmets?)|led caps?", targets: ["/best-red-light-therapy-for-hair-growth", "/best-laser-cap-for-hair-growth"] },
@@ -135,11 +135,11 @@ const rules: Rule[] = [
   { pattern: "hair growth cycle|hair loss cycle|anagen", targets: ["/about-hair-growth/hair-loss-cycle"] },
   { pattern: "norwood(?: scale)?|ludwig(?: scale)?|stages of hair loss", targets: ["/about-hair-growth/stages-hair-loss"] },
   { pattern: "androgenetic alopecia|male[- ]pattern baldness|female[- ]pattern hair loss", targets: ["/about-hair-growth/stages-hair-loss", "/about-hair-growth/hair-growth-encyclopedia"] },
-  { pattern: "postpartum (?:hair loss|shedding)", targets: ["/how-long-does-postpartum-hair-loss-last", "/best-postpartum-hair-loss-products"] },
-  { pattern: "seborrheic dermatitis", targets: ["/does-dandruff-cause-hair-loss", "/best-dandruff-shampoo"] },
+  { pattern: "postpartum (?:hair loss|shedding)", targets: ["/best-postpartum-hair-loss-products", "/how-long-does-postpartum-hair-loss-last"] },
+  { pattern: "seborrheic dermatitis", targets: ["/best-dandruff-shampoo", "/does-dandruff-cause-hair-loss"] },
   { pattern: "dandruff shampoos? for colou?r[- ]treated hair", targets: ["/best-dandruff-shampoo-for-color-treated-hair"] },
   { pattern: "(?:anti-)?dandruff shampoos?", targets: ["/best-dandruff-shampoo", "/does-dandruff-cause-hair-loss"] },
-  { pattern: "dandruff", targets: ["/does-dandruff-cause-hair-loss", "/best-dandruff-shampoo"] },
+  { pattern: "dandruff", targets: ["/best-dandruff-shampoo", "/does-dandruff-cause-hair-loss"] },
   { pattern: "hard water", targets: ["/does-hard-water-cause-hair-loss", "/best-shower-filter-for-hair"] },
   { pattern: "heat styling", targets: ["/does-heat-styling-cause-hair-loss", "/best-heat-protectant-spray"] },
   { pattern: "(?:normal|daily) shedding|hairs (?:a|per) day", targets: ["/how-much-hair-loss-is-normal-per-day"] },
@@ -186,8 +186,8 @@ const rules: Rule[] = [
   { pattern: "grow(?:ing)? (?:out )?curly hair", targets: ["/how-to-grow-curly-hair"] },
   { pattern: "hair types?|curl patterns?", targets: ["/what-hair-type-do-i-have"] },
   { pattern: "grapeseed oil", targets: ["/is-grapeseed-oil-good-for-hair"] },
-  { pattern: "black seed oil|nigella sativa", targets: ["/is-black-seed-oil-good-for-hair", "/best-black-seed-oil-for-hair"] },
-  { pattern: "amla(?: hair)? oil|amla", targets: ["/how-to-use-amla-oil-for-hair", "/best-amla-oil-for-hair"] },
+  { pattern: "black seed oil|nigella sativa", targets: ["/best-black-seed-oil-for-hair", "/is-black-seed-oil-good-for-hair"] },
+  { pattern: "amla(?: hair)? oil|amla", targets: ["/best-amla-oil-for-hair", "/how-to-use-amla-oil-for-hair"] },
   { pattern: "shampoos? for thick hair", targets: ["/best-shampoo-for-thick-hair"] },
   { pattern: "curl gels?|(?:hair )?gels? for curly hair|styling gels?", targets: ["/best-hair-gel-for-curly-hair"] },
   { pattern: "round brush(?:es)?", targets: ["/best-round-brush-for-fine-hair"] },
@@ -304,7 +304,12 @@ const MAX_LINKS_PER_PARAGRAPH = 2;
 const MAX_LINKS_PER_LONG_PARAGRAPH = 3;
 const LONG_PARAGRAPH_CHARS = 450;
 
-export type Linkify = (text: string) => ReactNode;
+/** FAQ answers render after the article body, which often uses the whole page
+ *  budget, so they get their own small one. They share the page's used targets,
+ *  so an FAQ never repeats a link the body already made. */
+export const MAX_FAQ_LINKS_PER_PAGE = 4;
+
+export type Linkify = ((text: string) => ReactNode) & { faq: (text: string) => ReactNode };
 
 /** A run of paragraph text, linked to `href` when set. */
 export interface LinkSegment {
@@ -320,8 +325,15 @@ export const autolinkTargets = [...new Set(rules.flatMap((r) => r.targets))];
  * linked runs. The HTML linker below and the Markdown renderers (lib/md) both
  * use it, so a page's Markdown copy links the same phrases as the page.
  */
-export function createSegmenter(self: string, skip: string[] = []): (text: string) => LinkSegment[] {
+export type Segment = ((text: string) => LinkSegment[]) & { faq: (text: string) => LinkSegment[] };
+
+export function createSegmenter(self: string, skip: string[] = []): Segment {
   const usedTargets = new Set<string>([self, ...skip]);
+  const body = makeSegment(usedTargets, MAX_LINKS_PER_PAGE);
+  return Object.assign(body, { faq: makeSegment(usedTargets, MAX_FAQ_LINKS_PER_PAGE) });
+}
+
+function makeSegment(usedTargets: Set<string>, max: number): (text: string) => LinkSegment[] {
   const usedRules = new Set<number>();
   let total = 0;
 
@@ -331,7 +343,7 @@ export function createSegmenter(self: string, skip: string[] = []): (text: strin
     let inParagraph = 0;
     const perParagraph = text.length >= LONG_PARAGRAPH_CHARS ? MAX_LINKS_PER_LONG_PARAGRAPH : MAX_LINKS_PER_PARAGRAPH;
 
-    while (total < MAX_LINKS_PER_PAGE && inParagraph < perParagraph) {
+    while (total < max && inParagraph < perParagraph) {
       let best: { index: number; length: number; href: string; rule: number } | null = null;
       compiled.forEach((rule, i) => {
         if (usedRules.has(i)) return;
@@ -366,18 +378,19 @@ export function createSegmenter(self: string, skip: string[] = []): (text: strin
 export function createLinker(self: string, skip: string[] = []): Linkify {
   const segment = createSegmenter(self, skip);
   let key = 0;
-
-  return function linkify(text: string): ReactNode {
-    const parts = segment(text);
-    if (parts.length === 1) return text;
-    return parts.map((p) =>
-      p.href ? (
-        <Link key={`al${key++}`} href={p.href}>
-          {p.text}
-        </Link>
-      ) : (
-        p.text
-      ),
-    );
-  };
+  const render = (seg: (text: string) => LinkSegment[]) =>
+    function linkify(text: string): ReactNode {
+      const parts = seg(text);
+      if (parts.length === 1) return text;
+      return parts.map((p) =>
+        p.href ? (
+          <Link key={`al${key++}`} href={p.href}>
+            {p.text}
+          </Link>
+        ) : (
+          p.text
+        ),
+      );
+    };
+  return Object.assign(render(segment), { faq: render(segment.faq) });
 }

@@ -38,7 +38,7 @@ export function guideDoc(data: GuideData): MdDoc {
       ...data.sections.map((s) => a.section(s, seg)),
       data.comparisonTable &&
         `${h(2, data.comparisonTableTitle ?? "Compared Side by Side")}\n\n${a.comparison(data.comparisonTable)}`,
-      a.faq(data.faq),
+      a.faq(data.faq, seg.faq),
       a.bottomLine(data.bottomLine),
     ],
     related: [

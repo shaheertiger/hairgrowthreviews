@@ -43,7 +43,7 @@ export function questionDoc(data: QuestionData): MdDoc {
       ...data.sections.slice(0, mid).map((s) => a.section(s, seg)),
       `**Our #1 pick for ${esc(pillar.crumb.replace(/^Best /, "").toLowerCase())}:** ${esc(top.name)}. ${esc(top.bottomLine)} (${link("check price", amazonProductLink(top.name, top.asin))})`,
       ...data.sections.slice(mid).map((s) => a.section(s, seg)),
-      a.faq(data.faq),
+      a.faq(data.faq, seg.faq),
       `${a.bottomLine(data.bottomLine)}\n\n${link(`See Our ${pillar.crumb} Picks`, roundupHref(pillar.slug))}`,
     ],
     related: [

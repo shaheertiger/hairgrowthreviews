@@ -181,7 +181,7 @@ export default function ReviewTemplate({ data }: { data: ReviewData }) {
 
             <section id="faq" className="prose-content mt-10 scroll-mt-24 border-t border-border-subtle pt-10">
               <h2>Frequently Asked Questions</h2>
-              <FAQAccordion items={data.faq} />
+              <FAQAccordion items={data.faq} linkify={linkify.faq} />
             </section>
 
             <section id="bottom-line" className="scroll-mt-24">

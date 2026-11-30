@@ -91,7 +91,7 @@ Do all five for every new page:
    - Put it before broader rules for the same words.
    - When a question post already owns the generic phrase, give the buying guide the first mention and keep the
      question post as the fallback target. Example: `"black seed oil|nigella sativa"` →
-     `["/is-black-seed-oil-good-for-hair", "/best-black-seed-oil-for-hair"]`.
+     `["/best-black-seed-oil-for-hair", "/is-black-seed-oil-good-for-hair"]`.
 2. **Out-links (cards)**: `relatedRoundups` lists the pillar, the sibling spin-offs and 5-8 related guides.
    `relatedGuides` lists the matching question posts. `relatedReviewSlugs` lists any reviewed product.
    All of them must resolve **(checked)**.

@@ -1,6 +1,7 @@
+import type { ReactNode } from "react";
 import { FaqItem } from "@/lib/types";
 
-export default function FAQAccordion({ items }: { items: FaqItem[] }) {
+export default function FAQAccordion({ items, linkify }: { items: FaqItem[]; linkify?: (text: string) => ReactNode }) {
   return (
     <div className="my-6 space-y-3">
       {items.map((item) => (
@@ -18,7 +19,7 @@ export default function FAQAccordion({ items }: { items: FaqItem[] }) {
             </span>
           </summary>
           <div className="px-5 pb-5 pt-0">
-            <p className="text-[0.95rem] leading-relaxed text-stone-600">{item.a}</p>
+            <p className="text-[0.95rem] leading-relaxed text-stone-600">{linkify ? linkify(item.a) : item.a}</p>
           </div>
         </details>
       ))}

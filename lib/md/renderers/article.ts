@@ -49,8 +49,8 @@ export function section(s: ContentSection, seg: Segmenter): string {
 }
 
 /** components/ui/FAQAccordion */
-export const faq = (items: FaqItem[]) =>
-  [h(2, "Frequently Asked Questions"), ...items.map((f) => `${h(3, f.q)}\n\n${esc(f.a)}`)].join("\n\n");
+export const faq = (items: FaqItem[], seg?: Segmenter) =>
+  [h(2, "Frequently Asked Questions"), ...items.map((f) => `${h(3, f.q)}\n\n${seg ? segments(seg(f.a)) : esc(f.a)}`)].join("\n\n");
 
 /** components/ui/BottomLineBox */
 export const bottomLine = (text: string) => `${h(2, "The Bottom Line")}\n\n${esc(text)}`;

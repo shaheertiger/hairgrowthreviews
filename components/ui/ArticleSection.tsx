@@ -2,7 +2,7 @@ import { ContentSection } from "@/lib/types";
 import PullQuote from "./PullQuote";
 import KeyPoint from "./KeyPoint";
 import ComparisonTable from "./ComparisonTable";
-import type { Linkify } from "@/lib/autolink";
+import type { ReactNode } from "react";
 
 /**
  * Renders one article section with visual rhythm: a numbered heading, body
@@ -17,7 +17,7 @@ export default function ArticleSection({
   section: ContentSection;
   index?: number;
   /** Adds contextual in-text links; see lib/autolink. */
-  linkify?: Linkify;
+  linkify?: (text: string) => ReactNode;
 }) {
   // Place the pull quote after the first paragraph so it breaks up the section
   // early, rather than stranding it at the very top or bottom.

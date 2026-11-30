@@ -43,7 +43,7 @@ export function reviewDoc(data: ReviewData): MdDoc {
       ...data.sections.map((s) => a.section(s, seg)),
       data.safetyNote && quote(`**Safety Note:** ${esc(data.safetyNote)}`),
       data.comparisonTable && `${h(2, `How ${data.productName} Compares`)}\n\n${a.comparison(data.comparisonTable)}`,
-      a.faq(data.faq),
+      a.faq(data.faq, seg.faq),
       a.bottomLine(data.bottomLine),
       data.guarantee && `Guarantee: ${esc(data.guarantee)}`,
     ],
