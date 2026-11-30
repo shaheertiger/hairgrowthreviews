@@ -375,6 +375,10 @@ export const bestHairGrowthProductsForMen: RoundupData = {
   ],
   faq: [
     {
+      q: "Do I need special styling products if my hair is thinning?",
+      a: "Not special ones, just lighter ones. Heavy waxes and greasy pomades clump thin strands together and show more scalp, while matte clays, light pastes and thickening sprays add grip without weight. Our guide to the best hair products for men covers styling picks by hair type; pair them with the growth treatments on this page rather than relying on styling alone.",
+    },
+    {
       q: "What is the best hair growth product for men?",
       a: "For most men, the best hair growth product is 5% minoxidil, and Men's Rogaine 5% Foam is the easiest version to use twice a day. If budget matters and your scalp tolerates liquids, Kirkland Signature 5% Solution delivers the same drug for much less. Ask a doctor about finasteride as well.",
     },
@@ -406,6 +410,7 @@ export const bestHairGrowthProductsForMen: RoundupData = {
   bottomLine:
     "The best hair growth products for men start with minoxidil: Men's Rogaine 5% Foam for comfort, or Kirkland's 5% solution for value. Pair it with a doctor's advice on finasteride, then add ketoconazole shampoo, microneedling or a laser cap if you want more. Use saw palmetto and hair fibers as optional support, and judge everything over months, not weeks.",
   relatedRoundups: [
+    "best-pumpkin-seed-oil-for-hair-loss",
     "best-hair-growth-oil-for-men",
     "best-minoxidil-foam",
     "best-minoxidil-for-men",

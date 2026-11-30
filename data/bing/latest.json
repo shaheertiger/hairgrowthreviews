@@ -1,90 +1,97 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-30",
  "siteUrl": "https://www.hairgrowthreviews.com/",
  "days": 90,
  "totals": {
-  "clicks": 166,
-  "impressions": 5177,
-  "pagesWithImpressions": 63,
-  "sitemapPages": 273
+  "clicks": 214,
+  "impressions": 6846,
+  "pagesWithImpressions": 78,
+  "sitemapPages": 292
  },
  "clusters": [
   {
    "cluster": "batana",
-   "clicks": 62,
-   "impressions": 2135,
+   "clicks": 79,
+   "impressions": 2631,
    "pages": 2,
-   "clicksPerPage": 31
+   "clicksPerPage": 39.5
   },
   {
    "cluster": "brand reviews",
-   "clicks": 28,
-   "impressions": 422,
-   "pages": 6,
+   "clicks": 33,
+   "impressions": 570,
+   "pages": 7,
    "clicksPerPage": 4.7
   },
   {
-   "cluster": "pumpkin seed oil",
-   "clicks": 27,
-   "impressions": 485,
-   "pages": 1,
-   "clicksPerPage": 27
+   "cluster": "other",
+   "clicks": 29,
+   "impressions": 1496,
+   "pages": 20,
+   "clicksPerPage": 1.5
   },
   {
-   "cluster": "other",
-   "clicks": 17,
-   "impressions": 789,
-   "pages": 16,
-   "clicksPerPage": 1.1
+   "cluster": "pumpkin seed oil",
+   "clicks": 29,
+   "impressions": 502,
+   "pages": 1,
+   "clicksPerPage": 29
   },
   {
    "cluster": "supplements",
-   "clicks": 9,
-   "impressions": 175,
-   "pages": 7,
-   "clicksPerPage": 1.3
+   "clicks": 11,
+   "impressions": 179,
+   "pages": 8,
+   "clicksPerPage": 1.4
   },
   {
    "cluster": "minoxidil",
+   "clicks": 8,
+   "impressions": 501,
+   "pages": 6,
+   "clicksPerPage": 1.3
+  },
+  {
+   "cluster": "styling & tools",
    "clicks": 6,
-   "impressions": 386,
-   "pages": 4,
-   "clicksPerPage": 1.5
+   "impressions": 103,
+   "pages": 9,
+   "clicksPerPage": 0.7
+  },
+  {
+   "cluster": "other oils",
+   "clicks": 5,
+   "impressions": 307,
+   "pages": 3,
+   "clicksPerPage": 1.7
   },
   {
    "cluster": "hair care",
    "clicks": 5,
-   "impressions": 47,
-   "pages": 11,
-   "clicksPerPage": 0.5
+   "impressions": 63,
+   "pages": 13,
+   "clicksPerPage": 0.4
   },
   {
-   "cluster": "other oils",
+   "cluster": "laser / devices",
    "clicks": 4,
-   "impressions": 290,
+   "impressions": 373,
    "pages": 2,
    "clicksPerPage": 2
   },
   {
-   "cluster": "styling & tools",
-   "clicks": 4,
-   "impressions": 64,
-   "pages": 8,
-   "clicksPerPage": 0.5
-  },
-  {
-   "cluster": "laser / devices",
-   "clicks": 2,
-   "impressions": 287,
-   "pages": 2,
+   "cluster": "ketoconazole / dandruff",
+   "clicks": 3,
+   "impressions": 80,
+   "pages": 3,
    "clicksPerPage": 1
   },
   {
-   "cluster": "ketoconazole / dandruff",
+   "cluster": "rosemary",
    "clicks": 1,
-   "impressions": 73,
-   "pages": 2,
-   "clicksPerPage": 0.5
+   "impressions": 25,
+   "pages": 1,
+   "clicksPerPage": 1
   },
   {
    "cluster": "castor",
@@ -94,41 +101,41 @@
    "clicksPerPage": 1
   },
   {
-   "cluster": "rosemary",
+   "cluster": "dht / saw palmetto",
    "clicks": 0,
-   "impressions": 21,
-   "pages": 1,
+   "impressions": 13,
+   "pages": 2,
    "clicksPerPage": 0
   }
  ],
  "winners": [
   {
    "key": "/best-batana-oil",
-   "clicks": 60,
-   "impressions": 1933,
+   "clicks": 77,
+   "impressions": 2396,
    "position": 5.4,
-   "ctr": 3.1
+   "ctr": 3.2
   },
   {
    "key": "/best-pumpkin-seed-oil-for-hair-loss",
-   "clicks": 27,
-   "impressions": 485,
-   "position": 4.7,
-   "ctr": 5.6
+   "clicks": 29,
+   "impressions": 502,
+   "position": 4.6,
+   "ctr": 5.8
   },
   {
    "key": "/reviews/aveda-invati-scalp-revitalizer",
    "clicks": 27,
-   "impressions": 408,
+   "impressions": 434,
    "position": 4.2,
-   "ctr": 6.6
+   "ctr": 6.2
   },
   {
    "key": "/best-hair-growth-products",
-   "clicks": 13,
-   "impressions": 600,
-   "position": 5.9,
-   "ctr": 2.2
+   "clicks": 17,
+   "impressions": 943,
+   "position": 6,
+   "ctr": 1.8
   },
   {
    "key": "/reviews/viviscal-extra-strength-hair-nutrient-tablets",
@@ -140,16 +147,51 @@
   {
    "key": "/find-a-treatment/minoxidil-rogaine",
    "clicks": 5,
-   "impressions": 334,
+   "impressions": 378,
    "position": 5.7,
-   "ctr": 1.5
+   "ctr": 1.3
   },
   {
    "key": "/best-hair-growth-oil",
-   "clicks": 3,
-   "impressions": 265,
+   "clicks": 4,
+   "impressions": 280,
    "position": 6.4,
-   "ctr": 1.1
+   "ctr": 1.4
+  },
+  {
+   "key": "/black-friday-hair-tool-deals",
+   "clicks": 4,
+   "impressions": 176,
+   "position": 4,
+   "ctr": 2.3
+  },
+  {
+   "key": "/best-hair-detangler",
+   "clicks": 4,
+   "impressions": 108,
+   "position": 4.9,
+   "ctr": 3.7
+  },
+  {
+   "key": "/best-hair-brush-for-thinning-hair",
+   "clicks": 4,
+   "impressions": 30,
+   "position": 4.7,
+   "ctr": 13.3
+  },
+  {
+   "key": "/best-scalp-massager",
+   "clicks": 3,
+   "impressions": 372,
+   "position": 6.7,
+   "ctr": 0.8
+  },
+  {
+   "key": "/reviews/nizoral-d-anti-dandruff-shampoo",
+   "clicks": 3,
+   "impressions": 73,
+   "position": 5.6,
+   "ctr": 4.1
   },
   {
    "key": "/best-shampoo-for-dry-damaged-hair",
@@ -161,23 +203,37 @@
   {
    "key": "/does-batana-oil-grow-hair",
    "clicks": 2,
-   "impressions": 202,
-   "position": 6.2,
-   "ctr": 1
+   "impressions": 235,
+   "position": 6.4,
+   "ctr": 0.9
+  },
+  {
+   "key": "/best-hair-products-for-men",
+   "clicks": 2,
+   "impressions": 112,
+   "position": 5.3,
+   "ctr": 1.8
+  },
+  {
+   "key": "/how-long-does-minoxidil-take-to-work",
+   "clicks": 2,
+   "impressions": 70,
+   "position": 5.2,
+   "ctr": 2.9
+  },
+  {
+   "key": "/best-hair-cutting-shears",
+   "clicks": 2,
+   "impressions": 38,
+   "position": 5,
+   "ctr": 5.3
   },
   {
    "key": "/best-hair-fibers-for-thinning-hair",
    "clicks": 2,
-   "impressions": 24,
-   "position": 4.6,
-   "ctr": 8.3
-  },
-  {
-   "key": "/best-hair-brush-for-thinning-hair",
-   "clicks": 2,
-   "impressions": 17,
+   "impressions": 28,
    "position": 4.5,
-   "ctr": 11.8
+   "ctr": 7.1
   },
   {
    "key": "/best-vitamin-d-supplement-for-hair-loss",
@@ -187,18 +243,11 @@
    "ctr": 28.6
   },
   {
-   "key": "/best-scalp-massager",
+   "key": "/best-scalp-scrub",
    "clicks": 1,
-   "impressions": 286,
-   "position": 6.7,
-   "ctr": 0.3
-  },
-  {
-   "key": "/reviews/nizoral-d-anti-dandruff-shampoo",
-   "clicks": 1,
-   "impressions": 71,
-   "position": 5.5,
-   "ctr": 1.4
+   "impressions": 77,
+   "position": 6.6,
+   "ctr": 1.3
   },
   {
    "key": "/best-hair-spray",
@@ -210,9 +259,16 @@
   {
    "key": "/best-dyson-supersonic-alternative",
    "clicks": 1,
-   "impressions": 27,
-   "position": 3.8,
-   "ctr": 3.7
+   "impressions": 50,
+   "position": 4.3,
+   "ctr": 2
+  },
+  {
+   "key": "/best-minoxidil-for-women",
+   "clicks": 1,
+   "impressions": 28,
+   "position": 6,
+   "ctr": 3.6
   },
   {
    "key": "/reviews/pura-dor-hair-loss-prevention-therapy-premium-organic-argan-oil-shampoo",
@@ -222,18 +278,25 @@
    "ctr": 4
   },
   {
-   "key": "/how-long-does-minoxidil-take-to-work",
+   "key": "/best-rosemary-oil-for-hair-growth",
    "clicks": 1,
-   "impressions": 24,
-   "position": 5.5,
-   "ctr": 4.2
+   "impressions": 25,
+   "position": 5.2,
+   "ctr": 4
   },
   {
-   "key": "/best-hair-products-for-men",
+   "key": "/reviews/divi-scalp-serum",
    "clicks": 1,
    "impressions": 16,
-   "position": 7,
+   "position": 5,
    "ctr": 6.3
+  },
+  {
+   "key": "/best-hair-growth-vitamins",
+   "clicks": 1,
+   "impressions": 6,
+   "position": 5.7,
+   "ctr": 16.7
   },
   {
    "key": "/reviews/just-natural-hair-growth-treatment",
@@ -264,6 +327,13 @@
    "ctr": 33.3
   },
   {
+   "key": "/best-flat-iron-for-thin-hair",
+   "clicks": 1,
+   "impressions": 3,
+   "position": 5,
+   "ctr": 33.3
+  },
+  {
    "key": "/best-biotin-for-hair-growth",
    "clicks": 1,
    "impressions": 2,
@@ -287,130 +357,42 @@
  ],
  "nearMiss": [
   {
-   "key": "/best-scalp-scrub",
+   "key": "/best-minoxidil-for-men",
    "clicks": 0,
-   "impressions": 37,
-   "position": 6.1,
+   "impressions": 20,
+   "position": 7.4,
    "ctr": 0,
    "topQueries": [
     {
-     "key": "best scalp scrub for itching",
+     "key": "best minoxidil for men",
      "clicks": 0,
-     "impressions": 2,
-     "position": 4,
+     "impressions": 4,
+     "position": 7.5,
      "ctr": 0
     },
     {
-     "key": "best scalp scrub for dandruff buying guide",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 6,
-     "ctr": 0
-    },
-    {
-     "key": "best best scalp scrub for dandruff",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 8.5,
-     "ctr": 0
-    },
-    {
-     "key": "what scalp scrub is good for hair growth",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 5,
-     "ctr": 0
-    },
-    {
-     "key": "best scalp cleaner",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 9,
-     "ctr": 0
-    }
-   ]
-  },
-  {
-   "key": "/best-rosemary-oil-for-hair-growth",
-   "clicks": 0,
-   "impressions": 21,
-   "position": 5,
-   "ctr": 0,
-   "topQueries": [
-    {
-     "key": "best rosemary oil hair growth",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 5.5,
-     "ctr": 0
-    },
-    {
-     "key": "rosemary essential oils for hair and  comparaison",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 4,
-     "ctr": 0
-    },
-    {
-     "key": "whats the best rosemary for your hair",
+     "key": "best foam minoxidil for men",
      "clicks": 0,
      "impressions": 1,
      "position": 3,
      "ctr": 0
     },
     {
-     "key": "rosemary oil routine for hair growth",
+     "key": "hgtg minoxidil for men reviews",
      "clicks": 0,
      "impressions": 1,
-     "position": 7,
+     "position": 4,
      "ctr": 0
     },
     {
-     "key": "rosemary hair growth oil reviews",
+     "key": "best brand minoxidil for beard",
      "clicks": 0,
      "impressions": 1,
-     "position": 6,
-     "ctr": 0
-    }
-   ]
-  },
-  {
-   "key": "/best-minoxidil-for-women",
-   "clicks": 0,
-   "impressions": 20,
-   "position": 6,
-   "ctr": 0,
-   "topQueries": [
-    {
-     "key": "best minoxidil for women hair growth",
-     "clicks": 0,
-     "impressions": 9,
-     "position": 6,
+     "position": 8,
      "ctr": 0
     },
     {
-     "key": "minoxidil for women foam best",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 5,
-     "ctr": 0
-    },
-    {
-     "key": "best minoxidil for women",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 7,
-     "ctr": 0
-    },
-    {
-     "key": "best minoxidil drops for women",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 5,
-     "ctr": 0
-    },
-    {
-     "key": "best minoxidil product for women",
+     "key": "highest rated minoxidil for men",
      "clicks": 0,
      "impressions": 1,
      "position": 7,
@@ -447,17 +429,17 @@
      "ctr": 0
     },
     {
-     "key": "which silk pillowcase is best for hair growth#!#",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 2,
-     "ctr": 0
-    },
-    {
      "key": "silicone pillow case for hair",
      "clicks": 0,
      "impressions": 1,
      "position": 5,
+     "ctr": 0
+    },
+    {
+     "key": "which silk pillowcase is best for hair growth#!#",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 2,
      "ctr": 0
     }
    ]
@@ -484,13 +466,6 @@
      "ctr": 0
     },
     {
-     "key": "atanail for hair growth reviews",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 3,
-     "ctr": 0
-    },
-    {
      "key": "rosedil for hair growth reviews",
      "clicks": 0,
      "impressions": 1,
@@ -498,10 +473,61 @@
      "ctr": 0
     },
     {
-     "key": "regrowth shampoo review",
+     "key": "rosedil for hair growth reviews and complaints consumer reports today",
      "clicks": 0,
      "impressions": 1,
-     "position": 8,
+     "position": 4,
+     "ctr": 0
+    },
+    {
+     "key": "afc 001 hair growth reviews",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 1,
+     "ctr": 0
+    }
+   ]
+  },
+  {
+   "key": "/best-dyson-airwrap-alternative",
+   "clicks": 0,
+   "impressions": 11,
+   "position": 4.5,
+   "ctr": 0,
+   "topQueries": [
+    {
+     "key": "dyson hair styler alternative",
+     "clicks": 0,
+     "impressions": 2,
+     "position": 1,
+     "ctr": 0
+    },
+    {
+     "key": "dyson airwrap hair brands list",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 5,
+     "ctr": 0
+    },
+    {
+     "key": "best affordable dyson airwrap alternative curls 2026 test",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 6,
+     "ctr": 0
+    },
+    {
+     "key": "what is the best alternative.to dyson airwand",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 7,
+     "ctr": 0
+    },
+    {
+     "key": "shark dyson airwarp alternative",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 5,
      "ctr": 0
     }
    ]
@@ -535,61 +561,61 @@
      "ctr": 0
     },
     {
-     "key": "the best phosphate free shampoo",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 4,
-     "ctr": 0
-    },
-    {
      "key": "best professional sulfate free shampoo for women",
      "clicks": 0,
      "impressions": 1,
      "position": 5,
      "ctr": 0
-    }
-   ]
-  },
-  {
-   "key": "/best-dyson-airwrap-alternative",
-   "clicks": 0,
-   "impressions": 10,
-   "position": 4.4,
-   "ctr": 0,
-   "topQueries": [
-    {
-     "key": "dyson hair styler alternative",
-     "clicks": 0,
-     "impressions": 2,
-     "position": 1,
-     "ctr": 0
     },
     {
-     "key": "what is the best alternative.to dyson airwand",
+     "key": "best  gentle, sulfate-free hydrating shampoo",
      "clicks": 0,
      "impressions": 1,
      "position": 7,
      "ctr": 0
+    }
+   ]
+  },
+  {
+   "key": "/best-dht-blocker",
+   "clicks": 0,
+   "impressions": 10,
+   "position": 6,
+   "ctr": 0,
+   "topQueries": [
+    {
+     "key": "best dht blocker for women's hair loss",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 10,
+     "ctr": 0
     },
     {
-     "key": "shark dyson airwarp alternative",
+     "key": "dht blocker supplement for men reviews",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 9,
+     "ctr": 0
+    },
+    {
+     "key": "dht blocker drugs list",
+     "clicks": 0,
+     "impressions": 1,
+     "position": 9,
+     "ctr": 0
+    },
+    {
+     "key": "if i cant afford finasteride what would be the best over the counter combination of supplements i can take such as saw palmetto",
      "clicks": 0,
      "impressions": 1,
      "position": 5,
      "ctr": 0
     },
     {
-     "key": "dyson airwrap hair brands list",
+     "key": "best dht blockers for hair loss reviews",
      "clicks": 0,
      "impressions": 1,
      "position": 5,
-     "ctr": 0
-    },
-    {
-     "key": "best affordable dyson airwrap alternative curls 2026 test",
-     "clicks": 0,
-     "impressions": 1,
-     "position": 6,
      "ctr": 0
     }
    ]
@@ -597,39 +623,53 @@
  ],
  "lowCtr": [
   {
+   "key": "/best-hair-growth-products",
+   "clicks": 17,
+   "impressions": 943,
+   "position": 6,
+   "ctr": 1.8
+  },
+  {
    "key": "/find-a-treatment/minoxidil-rogaine",
    "clicks": 5,
-   "impressions": 334,
+   "impressions": 378,
    "position": 5.7,
-   "ctr": 1.5
+   "ctr": 1.3
   },
   {
    "key": "/best-hair-growth-oil",
-   "clicks": 3,
-   "impressions": 265,
+   "clicks": 4,
+   "impressions": 280,
    "position": 6.4,
-   "ctr": 1.1
+   "ctr": 1.4
+  },
+  {
+   "key": "/best-scalp-massager",
+   "clicks": 3,
+   "impressions": 372,
+   "position": 6.7,
+   "ctr": 0.8
   },
   {
    "key": "/does-batana-oil-grow-hair",
    "clicks": 2,
-   "impressions": 202,
-   "position": 6.2,
-   "ctr": 1
+   "impressions": 235,
+   "position": 6.4,
+   "ctr": 0.9
   },
   {
-   "key": "/best-scalp-massager",
-   "clicks": 1,
-   "impressions": 286,
-   "position": 6.7,
-   "ctr": 0.3
+   "key": "/best-hair-products-for-men",
+   "clicks": 2,
+   "impressions": 112,
+   "position": 5.3,
+   "ctr": 1.8
   },
   {
-   "key": "/reviews/nizoral-d-anti-dandruff-shampoo",
+   "key": "/best-scalp-scrub",
    "clicks": 1,
-   "impressions": 71,
-   "position": 5.5,
-   "ctr": 1.4
+   "impressions": 77,
+   "position": 6.6,
+   "ctr": 1.3
   },
   {
    "key": "/best-hair-spray",
@@ -640,21 +680,21 @@
   }
  ],
  "zeroClick": [
-  "/best-scalp-scrub",
-  "/best-rosemary-oil-for-hair-growth",
-  "/best-minoxidil-for-women",
+  "/best-minoxidil-for-men",
   "/best-silk-pillowcase-for-hair",
   "/",
-  "/best-sulfate-free-shampoo",
   "/best-dyson-airwrap-alternative",
-  "/best-minoxidil-for-men",
+  "/best-sulfate-free-shampoo",
+  "/best-dht-blocker",
+  "/best-hair-growth-serum",
+  "/best-shampoo-for-itchy-scalp",
+  "/best-clarifying-shampoo",
   "/best-iron-supplement-for-hair-loss",
   "/reviews/mane-n-tail-shampoo",
-  "/best-hair-growth-serum",
-  "/best-hair-growth-vitamins",
-  "/best-shampoo-for-itchy-scalp",
+  "/do-hair-fibers-cause-hair-loss",
   "/best-beard-growth-products",
   "/best-hair-dye-for-men",
+  "/best-ketoconazole-shampoo",
   "/best-hair-care-products-for-women",
   "/best-anti-frizz-serum",
   "/does-collagen-help-hair-growth",
@@ -662,21 +702,27 @@
   "/best-hair-clippers",
   "/about-hair-growth/stages-hair-loss",
   "/best-hair-dye-to-cover-gray",
+  "/best-dandruff-shampoo",
+  "/best-curl-cream-for-curly-hair",
+  "/does-saw-palmetto-block-dht",
+  "/what-happens-if-you-stop-using-minoxidil",
   "/best-hair-growth-shampoo",
-  "/does-hard-water-cause-hair-loss",
   "/how-much-hair-loss-is-normal-per-day",
+  "/does-hard-water-cause-hair-loss",
   "/reviews/revivogen-scalp-therapy-formula",
   "/best-heated-rollers",
-  "/best-hair-detangler",
-  "/best-dandruff-shampoo",
-  "/reviews",
-  "/does-wearing-a-hat-cause-hair-loss",
-  "/best-nose-hair-trimmer",
-  "/find-a-treatment/supplements",
-  "/best-purple-shampoo",
-  "/best-shampoo-for-chemo-hair",
   "/best-body-groomer-for-men",
-  "/best-round-brush-for-fine-hair"
+  "/best-hot-oil-treatment-for-hair",
+  "/can-women-use-mens-minoxidil",
+  "/best-hair-straightening-brush",
+  "/reviews",
+  "/find-a-treatment/supplements",
+  "/best-nose-hair-trimmer",
+  "/does-wearing-a-hat-cause-hair-loss",
+  "/best-shampoo-for-chemo-hair",
+  "/best-purple-shampoo",
+  "/best-round-brush-for-fine-hair",
+  "/best-beard-grooming-kit"
  ],
  "invisible": [
   "/best",
@@ -702,7 +748,6 @@
   "/best-hair-oil-for-thinning-hair",
   "/best-laser-cap-for-hair-growth",
   "/best-derma-roller-for-hair-growth",
-  "/best-ketoconazole-shampoo",
   "/best-dht-blocker-shampoo",
   "/best-shampoo-for-thinning-hair",
   "/best-hair-products-for-curly-hair",
@@ -716,21 +761,33 @@
   "/best-curling-iron",
   "/best-hair-dryer-brush",
   "/best-leave-in-conditioner",
-  "/best-clarifying-shampoo",
   "/best-hair-topper-for-thinning-hair",
   "/best-shower-filter-for-hair",
   "/best-head-shaver",
   "/best-electric-shaver-for-men",
-  "/best-hair-straightening-brush",
-  "/best-beard-grooming-kit",
   "/batana-oil-reviews",
   "/best-batana-oil-shampoo-and-conditioner",
+  "/best-batana-oil-paste",
+  "/best-batana-oil-serum",
+  "/best-black-seed-oil-for-hair",
+  "/best-peppermint-oil-for-hair-growth",
+  "/best-tea-tree-shampoo",
+  "/best-emu-oil-for-hair",
+  "/best-biotin-shampoo",
+  "/best-caffeine-shampoo",
+  "/best-onion-shampoo",
+  "/best-amla-oil-for-hair",
+  "/best-rice-water-shampoo",
+  "/best-olive-oil-for-hair",
+  "/best-bhringraj-oil",
+  "/best-chebe-powder",
+  "/best-ginger-shampoo",
+  "/best-tea-tree-oil-for-hair",
+  "/best-aloe-vera-gel-for-hair",
   "/best-pumpkin-seed-oil-capsules-for-hair-loss",
   "/best-wig-for-women-with-hair-loss",
   "/best-shampoo-for-oily-hair",
   "/best-at-home-hair-color",
-  "/black-friday-hair-tool-deals",
-  "/best-dht-blocker",
   "/best-peptide-serum-for-hair-growth",
   "/best-hair-growth-products-for-black-hair",
   "/best-shampoo-and-conditioner-for-thin-hair",
@@ -740,7 +797,6 @@
   "/best-oil-for-low-porosity-hair",
   "/best-conditioner-for-dry-frizzy-hair",
   "/best-shampoo-for-gray-hair",
-  "/best-flat-iron-for-thin-hair",
   "/best-blow-dryer-for-men",
   "/best-pomade-for-thin-hair",
   "/best-products-for-hair-extensions",
@@ -758,44 +814,37 @@
   "/best-shampoo-for-keratin-treated-hair",
   "/best-shampoo-for-curly-hair",
   "/best-conditioner-for-curly-hair",
-  "/best-curl-cream-for-curly-hair",
   "/best-mousse-for-curly-hair",
   "/best-hair-straightener-for-thick-hair",
   "/best-texture-spray-for-fine-hair",
   "/best-shampoo-for-low-porosity-hair",
   "/best-halo-hair-extensions",
-  "/best-hair-cutting-shears",
   "/best-edge-control-for-4c-hair",
   "/best-hair-oil-for-curly-hair",
   "/best-hair-oil-for-dry-hair",
   "/best-hair-oil-for-frizzy-hair",
   "/best-hair-oil-for-fine-hair",
-  "/best-hot-oil-treatment-for-hair",
   "/best-shampoo-for-thick-hair",
   "/best-hair-gel-for-curly-hair",
   "/best-hair-bonnet-for-sleeping",
   "/best-aveda-invati-alternative",
   "/best-viviscal-alternative",
   "/how-often-should-you-derma-roll-your-scalp",
-  "/do-hair-fibers-cause-hair-loss",
   "/does-heat-styling-cause-hair-loss",
   "/does-dry-shampoo-cause-hair-loss",
   "/minoxidil-shedding-how-long-does-it-last",
-  "/can-women-use-mens-minoxidil",
   "/can-you-use-minoxidil-and-ketoconazole-together",
   "/does-dandruff-cause-hair-loss",
   "/can-stress-cause-hair-loss",
   "/how-long-does-postpartum-hair-loss-last",
   "/does-biotin-really-help-hair-growth",
   "/does-rosemary-oil-really-grow-hair",
-  "/does-saw-palmetto-block-dht",
   "/can-low-iron-cause-hair-loss",
   "/can-vitamin-d-deficiency-cause-hair-loss",
   "/does-castor-oil-grow-hair",
   "/does-pumpkin-seed-oil-help-hair-loss",
   "/does-scalp-massage-help-hair-growth",
   "/does-ketoconazole-shampoo-help-hair-loss",
-  "/what-happens-if-you-stop-using-minoxidil",
   "/do-dht-blocker-shampoos-work",
   "/does-minoxidil-work-for-beard-growth",
   "/do-eyelash-growth-serums-work",
@@ -882,8 +931,9 @@
   "/reviews/clofina-hair-revival-ampoule",
   "/reviews/tangl-hair-loss-treatment",
   "/reviews/vegamour-gro-hair-serum",
-  "/reviews/divi-scalp-serum",
   "/reviews/nutrafol",
+  "/reviews/wild-growth-hair-oil",
+  "/reviews/mielle-rosemary-mint-oil",
   "/mane-n-tail-shampoo-read-first",
   "/about-hair-growth/hair-loss-cycle",
   "/about-hair-growth/hair-growth-encyclopedia",
@@ -1173,10 +1223,24 @@
    "ctr": 50
   },
   {
-   "key": "topical rogaine topical minoxidil what's the difference",
+   "key": "handcraft blends raw botana oil reviews",
    "clicks": 1,
    "impressions": 2,
-   "position": 3,
+   "position": 2,
+   "ctr": 50
+  },
+  {
+   "key": "cold pressed pumpkin seed oil for hair loss",
+   "clicks": 1,
+   "impressions": 2,
+   "position": 2,
+   "ctr": 50
+  },
+  {
+   "key": "is rogain otc only good for crown of the head hair regrowth",
+   "clicks": 1,
+   "impressions": 2,
+   "position": 1,
    "ctr": 50
   },
   {
@@ -1194,38 +1258,10 @@
    "ctr": 50
   },
   {
-   "key": "is rogain otc only good for crown of the head hair regrowth",
+   "key": "topical rogaine topical minoxidil what's the difference",
    "clicks": 1,
    "impressions": 2,
-   "position": 1,
-   "ctr": 50
-  },
-  {
-   "key": "cold pressed pumpkin seed oil for hair loss",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 2,
-   "ctr": 50
-  },
-  {
-   "key": "handcraft blends raw botana oil reviews",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 2,
-   "ctr": 50
-  },
-  {
-   "key": "botana oil reviews",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 1,
-   "ctr": 50
-  },
-  {
-   "key": "the best batana oil to use",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 1,
+   "position": 3,
    "ctr": 50
   },
   {
@@ -1243,6 +1279,13 @@
    "ctr": 50
   },
   {
+   "key": "botana oil reviews",
+   "clicks": 1,
+   "impressions": 2,
+   "position": 1,
+   "ctr": 50
+  },
+  {
    "key": "best batana companies",
    "clicks": 1,
    "impressions": 2,
@@ -1254,6 +1297,13 @@
    "clicks": 1,
    "impressions": 2,
    "position": 2,
+   "ctr": 50
+  },
+  {
+   "key": "the best batana oil to use",
+   "clicks": 1,
+   "impressions": 2,
+   "position": 1,
    "ctr": 50
   },
   {
@@ -1271,20 +1321,6 @@
    "ctr": 50
   },
   {
-   "key": "best hair oil for growth",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 9,
-   "ctr": 50
-  },
-  {
-   "key": "best vitamin d for hair",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 2,
-   "ctr": 50
-  },
-  {
    "key": "best vitamin d supplement for hair",
    "clicks": 1,
    "impressions": 2,
@@ -1292,17 +1328,10 @@
    "ctr": 50
   },
   {
-   "key": "shark black friday deals 2026 hair dryer",
+   "key": "best vitamin d for hair",
    "clicks": 1,
    "impressions": 2,
-   "position": 4,
-   "ctr": 50
-  },
-  {
-   "key": "hair shears choosng",
-   "clicks": 1,
-   "impressions": 2,
-   "position": 3,
+   "position": 2,
    "ctr": 50
   },
   {
@@ -1320,11 +1349,18 @@
    "ctr": 50
   },
   {
-   "key": "google review aveda invati",
+   "key": "hair shears choosng",
    "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
+   "impressions": 2,
+   "position": 3,
+   "ctr": 50
+  },
+  {
+   "key": "shark black friday deals 2026 hair dryer",
+   "clicks": 1,
+   "impressions": 2,
+   "position": 4,
+   "ctr": 50
   },
   {
    "key": "invati revitalizing scalp serum reviews",
@@ -1334,7 +1370,7 @@
    "ctr": 100
   },
   {
-   "key": "does aveda invati grow hair",
+   "key": "google review aveda invati",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
@@ -1348,10 +1384,31 @@
    "ctr": 100
   },
   {
+   "key": "does aveda invati grow hair",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
    "key": "just nutritive reviews hair growth",
    "clicks": 1,
    "impressions": 1,
    "position": 4,
+   "ctr": 100
+  },
+  {
+   "key": "how costly is rogaine and how long will foam last",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "oilsforextremehairgrowth",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 6,
    "ctr": 100
   },
   {
@@ -1369,13 +1426,6 @@
    "ctr": 100
   },
   {
-   "key": "oilsforextremehairgrowth",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 6,
-   "ctr": 100
-  },
-  {
    "key": "best light hold men's hair products reviews",
    "clicks": 1,
    "impressions": 1,
@@ -1390,38 +1440,17 @@
    "ctr": 100
   },
   {
-   "key": "how costly is rogaine and how long will foam last",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "where to buy bstaan oil",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 6,
-   "ctr": 100
-  },
-  {
-   "key": "hair massage devie",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 6,
-   "ctr": 100
-  },
-  {
-   "key": "does colour save shampoo work",
+   "key": "le bonapatana oils on sale through amazon",
    "clicks": 1,
    "impressions": 1,
    "position": 7,
    "ctr": 100
   },
   {
-   "key": "the best batana oil brand",
+   "key": "aveda invati ultra review",
    "clicks": 1,
    "impressions": 1,
-   "position": 5,
+   "position": 1,
    "ctr": 100
   },
   {
@@ -1439,10 +1468,10 @@
    "ctr": 100
   },
   {
-   "key": "who is the best at regrowing hair",
+   "key": "where to buy bstaan oil",
    "clicks": 1,
    "impressions": 1,
-   "position": 2,
+   "position": 6,
    "ctr": 100
   },
   {
@@ -1453,45 +1482,17 @@
    "ctr": 100
   },
   {
-   "key": "aveda invati ultra review",
+   "key": "the best batana oil brand",
    "clicks": 1,
    "impressions": 1,
-   "position": 1,
+   "position": 5,
    "ctr": 100
   },
   {
-   "key": "best pumpkin seed oil - advanced hair loss complex softgels",
+   "key": "hair massage devie",
    "clicks": 1,
    "impressions": 1,
    "position": 6,
-   "ctr": 100
-  },
-  {
-   "key": "le bonapatana oils on sale through amazon",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 7,
-   "ctr": 100
-  },
-  {
-   "key": "best pumpkin seed oilx fjr hair groth",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 4,
-   "ctr": 100
-  },
-  {
-   "key": "what is the best pumpkin seed pil to buy for hair loss",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
-   "key": "anvati advanced scalp aveda",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 7,
    "ctr": 100
   },
   {
@@ -1509,38 +1510,45 @@
    "ctr": 100
   },
   {
-   "key": "sweatvresistant hair fiber for thinning hair",
+   "key": "best pumpkin seed oilx fjr hair groth",
    "clicks": 1,
    "impressions": 1,
-   "position": 5,
+   "position": 4,
    "ctr": 100
   },
   {
-   "key": "what are the best pumpkin seed oils for hair growth",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
-   "ctr": 100
-  },
-  {
-   "key": "aveda invati hair treatment serum review",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "what brand is the best batana oil for hair loss",
+   "key": "who is the best at regrowing hair",
    "clicks": 1,
    "impressions": 1,
    "position": 2,
    "ctr": 100
   },
   {
-   "key": "aveda invati ultra advanced revitalizing scalp serum for dry or wet hair",
+   "key": "does colour save shampoo work",
    "clicks": 1,
    "impressions": 1,
-   "position": 4,
+   "position": 7,
+   "ctr": 100
+  },
+  {
+   "key": "best pumpkin seed oil - advanced hair loss complex softgels",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 6,
+   "ctr": 100
+  },
+  {
+   "key": "what is the best pumpkin seed pil to buy for hair loss",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "anvati advanced scalp aveda",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 7,
    "ctr": 100
   },
   {
@@ -1558,24 +1566,31 @@
    "ctr": 100
   },
   {
-   "key": "company batana purity test 2026",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 4,
-   "ctr": 100
-  },
-  {
-   "key": "aveda aviati scape revitalizer",
+   "key": "aveda invati hair treatment serum review",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
    "ctr": 100
   },
   {
-   "key": "are ther any other suppliers of batana oil other than kuri nuka",
+   "key": "what brand is the best batana oil for hair loss",
    "clicks": 1,
    "impressions": 1,
    "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "what are the best pumpkin seed oils for hair growth",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "company batana purity test 2026",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 4,
    "ctr": 100
   },
   {
@@ -1593,17 +1608,17 @@
    "ctr": 100
   },
   {
-   "key": "best authentic clean pumpkin seed oil supplement for hair loss",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
-   "key": "invati reviews",
+   "key": "aveda aviati scape revitalizer",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "are ther any other suppliers of batana oil other than kuri nuka",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
    "ctr": 100
   },
   {
@@ -1614,6 +1629,13 @@
    "ctr": 100
   },
   {
+   "key": "invati reviews",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
    "key": "pumpkin seed oil best one for hair",
    "clicks": 1,
    "impressions": 1,
@@ -1621,10 +1643,38 @@
    "ctr": 100
   },
   {
+   "key": "aveda invati ultra advanced revitalizing scalp serum for dry or wet hair",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 4,
+   "ctr": 100
+  },
+  {
+   "key": "sweatvresistant hair fiber for thinning hair",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 5,
+   "ctr": 100
+  },
+  {
+   "key": "best authentic clean pumpkin seed oil supplement for hair loss",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
    "key": "avh invati ultra serum 150ml review",
    "clicks": 1,
    "impressions": 1,
    "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "the best pumkin seed oil for hair loss",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
    "ctr": 100
   },
   {
@@ -1642,7 +1692,21 @@
    "ctr": 100
   },
   {
-   "key": "the best bantan oil for hair",
+   "key": "best botana oil n the market",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "best oumplin seed oil for hair loss uk reviews",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "is aveda invati any good",
    "clicks": 1,
    "impressions": 1,
    "position": 2,
@@ -1663,13 +1727,6 @@
    "ctr": 100
   },
   {
-   "key": "best caspr oil 4c hair",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
-   "ctr": 100
-  },
-  {
    "key": "ufna batana oil best brands",
    "clicks": 1,
    "impressions": 1,
@@ -1677,21 +1734,21 @@
    "ctr": 100
   },
   {
-   "key": "is aveda invati any good",
+   "key": "best caspr oil 4c hair",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "the best bantan oil for hair",
    "clicks": 1,
    "impressions": 1,
    "position": 2,
    "ctr": 100
   },
   {
-   "key": "best oumplin seed oil for hair loss uk reviews",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
-   "key": "best botana oil n the market",
+   "key": "www.the best batana oil.com",
    "clicks": 1,
    "impressions": 1,
    "position": 2,
@@ -1712,24 +1769,38 @@
    "ctr": 100
   },
   {
-   "key": "www.the best batana oil.com",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
-   "key": "the best pumkin seed oil for hair loss",
+   "key": "pumpkin oil capsules for hair health to buy what is best rate product",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
    "ctr": 100
   },
   {
-   "key": "northquick hair growth",
+   "key": "is maddox still the same as rogaine",
    "clicks": 1,
    "impressions": 1,
-   "position": 6,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "what is a good hair regrowth product",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 9,
+   "ctr": 100
+  },
+  {
+   "key": "best minoxidil for women 5% in the market",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "doesrevivogen have scientific data that shows it should work",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
    "ctr": 100
   },
   {
@@ -1754,31 +1825,10 @@
    "ctr": 100
   },
   {
-   "key": "doesrevivogen have scientific data that shows it should work",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
    "key": "whats the number one batana oil",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "pumpkin oil capsules for hair health to buy what is best rate product",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "is maddox still the same as rogaine",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
    "ctr": 100
   },
   {
@@ -1789,24 +1839,17 @@
    "ctr": 100
   },
   {
-   "key": "the best batan oil",
+   "key": "northquick hair growth",
    "clicks": 1,
    "impressions": 1,
-   "position": 1,
+   "position": 6,
    "ctr": 100
   },
   {
-   "key": "best minoxidil for women 5% in the market",
+   "key": "best pumkin seed oil for hair growth",
    "clicks": 1,
    "impressions": 1,
    "position": 3,
-   "ctr": 100
-  },
-  {
-   "key": "what is a good hair regrowth product",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 9,
    "ctr": 100
   },
   {
@@ -1831,6 +1874,13 @@
    "ctr": 100
   },
   {
+   "key": "loreal shampoos for dry damaged hair 2026",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 3,
+   "ctr": 100
+  },
+  {
    "key": "most pure batana on the market",
    "clicks": 1,
    "impressions": 1,
@@ -1842,6 +1892,13 @@
    "clicks": 1,
    "impressions": 1,
    "position": 5,
+   "ctr": 100
+  },
+  {
+   "key": "the best batan oil",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
    "ctr": 100
   },
   {
@@ -1859,49 +1916,14 @@
    "ctr": 100
   },
   {
-   "key": "best pumkin seed oil for hair growth",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
-   "ctr": 100
-  },
-  {
-   "key": "loreal shampoos for dry damaged hair 2026",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
-   "ctr": 100
-  },
-  {
-   "key": "biotin for hair growth trusted reviews",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 4,
-   "ctr": 100
-  },
-  {
-   "key": "3 best old school hair growth oils",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
-   "key": "which brst pumpkin seed oil for hair thinning to buy",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 7,
-   "ctr": 100
-  },
-  {
-   "key": "is toppik or batiste dry shampoo better for scalp",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
    "key": "best vitamin d for hair loss",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "best sulfurfree shampoo for dry damaged hair",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
@@ -1915,7 +1937,7 @@
    "ctr": 100
   },
   {
-   "key": "handcrafter blends batana oil versus kuri batana oil",
+   "key": "which bafna oil is good",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
@@ -1923,13 +1945,6 @@
   },
   {
    "key": "best bantana oil",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "which bafna oil is good",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
@@ -1947,6 +1962,48 @@
    "clicks": 1,
    "impressions": 1,
    "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "which brst pumpkin seed oil for hair thinning to buy",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 7,
+   "ctr": 100
+  },
+  {
+   "key": "3 best old school hair growth oils",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "handcrafter blends batana oil versus kuri batana oil",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "nizoral a-d 1% shampoo for dht hair loss",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "is toppik or batiste dry shampoo better for scalp",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "biotin for hair growth trusted reviews",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 4,
    "ctr": 100
   },
   {
@@ -1971,73 +2028,10 @@
    "ctr": 100
   },
   {
-   "key": "nizoral a-d 1% shampoo for dht hair loss",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "best sulfurfree shampoo for dry damaged hair",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
    "key": "lkotaneo banana oil",
    "clicks": 1,
    "impressions": 1,
    "position": 5,
-   "ctr": 100
-  },
-  {
-   "key": "100% batana oil hair growth",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
-   "ctr": 100
-  },
-  {
-   "key": "best reviewed hair growth products",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 4,
-   "ctr": 100
-  },
-  {
-   "key": "best honduras batana oil for black hair",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
-   "key": "do heated rollers have heat adjustment on their devices",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 5,
-   "ctr": 100
-  },
-  {
-   "key": "bataan oil reviews and ratings chart",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "top rated hair brushes for thinning gray hair",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 5,
-   "ctr": 100
-  },
-  {
-   "key": "who makes the best batana oil for hair",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
    "ctr": 100
   },
   {
@@ -2048,35 +2042,14 @@
    "ctr": 100
   },
   {
-   "key": "how well does divi hair serum work",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
-   "ctr": 100
-  },
-  {
-   "key": "which batana oil is best for hair growth",
+   "key": "best brush for thin hair to not",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "best dyson hair alternatives",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 8,
    "ctr": 100
   },
   {
    "key": "best batana hair growth product",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "top batana oils brand in usa",
    "clicks": 1,
    "impressions": 1,
    "position": 1,
@@ -2090,17 +2063,17 @@
    "ctr": 100
   },
   {
-   "key": "ckinical hair growth vitsmins reviews",
+   "key": "inexpensive scalp massagers",
    "clicks": 1,
    "impressions": 1,
-   "position": 2,
+   "position": 10,
    "ctr": 100
   },
   {
-   "key": "best pimkind seed oil.for hair loss",
+   "key": "top batana oils brand in usa",
    "clicks": 1,
    "impressions": 1,
-   "position": 3,
+   "position": 1,
    "ctr": 100
   },
   {
@@ -2111,10 +2084,17 @@
    "ctr": 100
   },
   {
-   "key": "best hair growth shampoos",
+   "key": "best pimkind seed oil.for hair loss",
    "clicks": 1,
    "impressions": 1,
-   "position": 5,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "ckinical hair growth vitsmins reviews",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
    "ctr": 100
   },
   {
@@ -2139,14 +2119,126 @@
    "ctr": 100
   },
   {
-   "key": "best gentle hairbrush for thinning hair",
+   "key": "bataan oil reviews and ratings chart",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "best hair growth shampoos",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 5,
+   "ctr": 100
+  },
+  {
+   "key": "do heated rollers have heat adjustment on their devices",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 5,
+   "ctr": 100
+  },
+  {
+   "key": "100% batana oil hair growth",
    "clicks": 1,
    "impressions": 1,
    "position": 3,
    "ctr": 100
   },
   {
+   "key": "top rated hair brushes for thinning gray hair",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 5,
+   "ctr": 100
+  },
+  {
+   "key": "who makes the best batana oil for hair",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "shark hair tool balkc friday",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "lab certified hair growth products",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "best kinky hair detangling kit",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "how well does divi hair serum work",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "which batana oil is best for hair growth",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 1,
+   "ctr": 100
+  },
+  {
+   "key": "best dyson hair alternatives",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 8,
+   "ctr": 100
+  },
+  {
+   "key": "best reviewed hair growth products",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 4,
+   "ctr": 100
+  },
+  {
+   "key": "best hair oil for growth",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 9,
+   "ctr": 100
+  },
+  {
+   "key": "best honduras batana oil for black hair",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
    "key": "minoxidil pills have effect after how long",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 3,
+   "ctr": 100
+  },
+  {
+   "key": "best topical dht blokers",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 2,
+   "ctr": 100
+  },
+  {
+   "key": "best gentle hairbrush for thinning hair",
    "clicks": 1,
    "impressions": 1,
    "position": 3,
@@ -2167,49 +2259,7 @@
    "ctr": 100
   },
   {
-   "key": "best kinky hair detangling kit",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "best brush for thin hair to not",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
    "key": "above hair shears reviews",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 2,
-   "ctr": 100
-  },
-  {
-   "key": "inexpensive scalp massagers",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 10,
-   "ctr": 100
-  },
-  {
-   "key": "shark hair tool balkc friday",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 3,
-   "ctr": 100
-  },
-  {
-   "key": "lab certified hair growth products",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 1,
-   "ctr": 100
-  },
-  {
-   "key": "best topical dht blokers",
    "clicks": 1,
    "impressions": 1,
    "position": 2,
@@ -2405,24 +2455,17 @@
    "ctr": 0
   },
   {
+   "key": "botana oil",
+   "clicks": 0,
+   "impressions": 6,
+   "position": 9.7,
+   "ctr": 0
+  },
+  {
    "key": "extra-strength marine protein",
    "clicks": 0,
    "impressions": 5,
    "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "batana natural hair growth reviews",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "annatto oil brands",
-   "clicks": 0,
-   "impressions": 5,
-   "position": 3,
    "ctr": 0
   },
   {
@@ -2433,10 +2476,10 @@
    "ctr": 0
   },
   {
-   "key": "botana oil",
+   "key": "annatto oil brands",
    "clicks": 0,
    "impressions": 5,
-   "position": 10,
+   "position": 3,
    "ctr": 0
   },
   {
@@ -2461,13 +2504,6 @@
    "ctr": 0
   },
   {
-   "key": "invati advanced scalp revitalizer",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 4.5,
-   "ctr": 0
-  },
-  {
    "key": "nizoral a-d anti-dandruff shampoo antifungal shampoo",
    "clicks": 0,
    "impressions": 4,
@@ -2482,31 +2518,10 @@
    "ctr": 0
   },
   {
-   "key": "dcxc batana oil for hair growth",
+   "key": "nizoral a-d",
    "clicks": 0,
    "impressions": 4,
-   "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "best scalp scrub for dandruff",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "reviews of beverly pumpkin seed oil for hair loss",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 8,
-   "ctr": 0
-  },
-  {
-   "key": "elego batana oil hair conditioner reviews",
-   "clicks": 0,
-   "impressions": 4,
-   "position": 7,
+   "position": 6.5,
    "ctr": 0
   },
   {
@@ -2517,6 +2532,34 @@
    "ctr": 0
   },
   {
+   "key": "elego batana oil hair conditioner reviews",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 7,
+   "ctr": 0
+  },
+  {
+   "key": "reviews of beverly pumpkin seed oil for hair loss",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "best scalp scrub for dandruff",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "dcxc batana oil for hair growth",
+   "clicks": 0,
+   "impressions": 4,
+   "position": 9,
+   "ctr": 0
+  },
+  {
    "key": "best minoxidil for women",
    "clicks": 0,
    "impressions": 4,
@@ -2524,10 +2567,10 @@
    "ctr": 0
   },
   {
-   "key": "which batana oil is best",
+   "key": "fvna batana oil for hair",
    "clicks": 0,
    "impressions": 4,
-   "position": 2.3,
+   "position": 9,
    "ctr": 0
   },
   {
@@ -2538,10 +2581,10 @@
    "ctr": 0
   },
   {
-   "key": "fvna batana oil for hair",
+   "key": "batana natural hair growth reviews",
    "clicks": 0,
    "impressions": 4,
-   "position": 9,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -2563,6 +2606,13 @@
    "clicks": 0,
    "impressions": 4,
    "position": 8,
+   "ctr": 0
+  },
+  {
+   "key": "invati advanced scalp revitalizer",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4.7,
    "ctr": 0
   },
   {
@@ -2594,6 +2644,13 @@
    "ctr": 0
   },
   {
+   "key": "which cleàrasil scrub is the most sandy feeling",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 2,
+   "ctr": 0
+  },
+  {
    "key": "silk pillowcase for hair",
    "clicks": 0,
    "impressions": 3,
@@ -2608,17 +2665,10 @@
    "ctr": 0
   },
   {
-   "key": "which cleàrasil scrub is the most sandy feeling",
+   "key": "hair oil to prevent everyday hair loss",
    "clicks": 0,
    "impressions": 3,
-   "position": 2,
-   "ctr": 0
-  },
-  {
-   "key": "nizoral a-d",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 6,
+   "position": 8,
    "ctr": 0
   },
   {
@@ -2626,13 +2676,6 @@
    "clicks": 0,
    "impressions": 3,
    "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "hair oil to prevent everyday hair loss",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 8,
    "ctr": 0
   },
   {
@@ -2650,10 +2693,10 @@
    "ctr": 0
   },
   {
-   "key": "rosemary oil hair growth reviews",
+   "key": "viviscal flavor",
    "clicks": 0,
    "impressions": 3,
-   "position": 7,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -2671,10 +2714,10 @@
    "ctr": 0
   },
   {
-   "key": "viviscal flavor",
+   "key": "rosemary oil hair growth reviews",
    "clicks": 0,
    "impressions": 3,
-   "position": 6,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -2706,10 +2749,24 @@
    "ctr": 0
   },
   {
-   "key": "cantu batana oil review",
+   "key": "which batana oil is best",
    "clicks": 0,
    "impressions": 3,
-   "position": 6,
+   "position": 2.3,
+   "ctr": 0
+  },
+  {
+   "key": "what is a good scalp massager",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "best shampoo for itchy scabby scalp",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 7,
    "ctr": 0
   },
   {
@@ -2727,24 +2784,10 @@
    "ctr": 0
   },
   {
-   "key": "best shampoo for itchy scabby scalp",
+   "key": "cantu batana oil review",
    "clicks": 0,
    "impressions": 3,
-   "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "what is a good scalp massager",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "best shampoo for postpartum hair loss if breast feeding",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 9,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -2755,10 +2798,38 @@
    "ctr": 0
   },
   {
+   "key": "best shampoo for postpartum hair loss if breast feeding",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 9,
+   "ctr": 0
+  },
+  {
+   "key": "best hair growth product",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 6.7,
+   "ctr": 0
+  },
+  {
+   "key": "how to make 4c hair not wrinkle when doing edges",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 10,
+   "ctr": 0
+  },
+  {
    "key": "best silky detangler treatment",
    "clicks": 0,
    "impressions": 3,
    "position": 6,
+   "ctr": 0
+  },
+  {
+   "key": "best men's hair care products",
+   "clicks": 0,
+   "impressions": 3,
+   "position": 5,
    "ctr": 0
   },
   {
@@ -2783,17 +2854,10 @@
    "ctr": 0
   },
   {
-   "key": "how to make 4c hair not wrinkle when doing edges",
+   "key": "invati adv scalp revital 10ml/.34floz",
    "clicks": 0,
-   "impressions": 3,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "best men's hair care products",
-   "clicks": 0,
-   "impressions": 3,
-   "position": 5,
+   "impressions": 2,
+   "position": 3.5,
    "ctr": 0
   },
   {
@@ -2801,13 +2865,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "invati adv scalp revital 10ml/.34floz",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 3.5,
    "ctr": 0
   },
   {
@@ -2825,24 +2882,10 @@
    "ctr": 0
   },
   {
-   "key": "invati ultra advanced re 10ml/.34floz",
+   "key": "invati serum",
    "clicks": 0,
    "impressions": 2,
-   "position": 10,
-   "ctr": 0
-  },
-  {
-   "key": "pura d'or beard shampoo user reviews",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4,
-   "ctr": 0
-  },
-  {
-   "key": "aveda invati scalp serum",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 4,
+   "position": 3,
    "ctr": 0
   },
   {
@@ -2860,10 +2903,24 @@
    "ctr": 0
   },
   {
-   "key": "invati serum",
+   "key": "aveda invati scalp serum",
    "clicks": 0,
    "impressions": 2,
-   "position": 3,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "pura d'or beard shampoo user reviews",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 4,
+   "ctr": 0
+  },
+  {
+   "key": "invati ultra advanced re 10ml/.34floz",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10,
    "ctr": 0
   },
   {
@@ -2881,10 +2938,10 @@
    "ctr": 0
   },
   {
-   "key": "rogaine_women_cmo_briefing_rogaine_brand",
+   "key": "viviscal oral supplements",
    "clicks": 0,
    "impressions": 2,
-   "position": 9,
+   "position": 6,
    "ctr": 0
   },
   {
@@ -2892,13 +2949,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 7,
-   "ctr": 0
-  },
-  {
-   "key": "viviscal oral supplements",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6,
    "ctr": 0
   },
   {
@@ -2923,6 +2973,13 @@
    "ctr": 0
   },
   {
+   "key": "rogaine_women_cmo_briefing_rogaine_brand",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 9,
+   "ctr": 0
+  },
+  {
    "key": "aveda invati men™ scalp revitalizer - thinning solutions (30ml)",
    "clicks": 0,
    "impressions": 2,
@@ -2930,17 +2987,24 @@
    "ctr": 0
   },
   {
+   "key": "hair care products for women",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 10,
+   "ctr": 0
+  },
+  {
+   "key": "best hair grownth oils in georgia country",
+   "clicks": 0,
+   "impressions": 2,
+   "position": 6,
+   "ctr": 0
+  },
+  {
    "key": "secret frizz fix serum",
    "clicks": 0,
    "impressions": 2,
    "position": 9,
-   "ctr": 0
-  },
-  {
-   "key": "comparing which is the best hair growth serum  the ordinary vs dr reju-all vs seapuri vs dr for hair growth",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 8,
    "ctr": 0
   },
   {
@@ -2952,13 +3016,6 @@
   },
   {
    "key": "best hair colour for men",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6,
-   "ctr": 0
-  },
-  {
-   "key": "best hair grownth oils in georgia country",
    "clicks": 0,
    "impressions": 2,
    "position": 6,
@@ -2983,13 +3040,6 @@
    "clicks": 0,
    "impressions": 2,
    "position": 3,
-   "ctr": 0
-  },
-  {
-   "key": "rosedil for hair growth reviews and complaints",
-   "clicks": 0,
-   "impressions": 2,
-   "position": 6,
    "ctr": 0
   }
  ]

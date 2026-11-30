@@ -415,7 +415,9 @@ export const bestHairProductsFor4cHair: RoundupData = {
   ],
   bottomLine:
     "4C hair needs water, slip and a rich seal, plus gentle handling. Start with a leave-in like Aunt Jackie's Quench, seal with Camille Rose Curlaide Moisture Butter, deep condition weekly, refresh mid-week and sleep on satin. Detangle damp in sections, keep styles gentle, and see a dermatologist if thinning, not breakage, is the problem.",
+  relatedReviewSlugs: ["bask-and-lather-scalp-stimulator-oil"],
   relatedRoundups: [
+    "batana-oil-reviews",
     "best-black-hair-care-products",
     "best-hair-detangler",
     "best-leave-in-conditioner",

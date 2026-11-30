@@ -392,7 +392,7 @@ export const bestShampooAndConditionerForThinHair: RoundupData = {
     "best-dht-blocker-shampoo",
     "best-minoxidil-for-women",
   ],
-  relatedReviewSlugs: ["nizoral-d-anti-dandruff-shampoo"],
+  relatedReviewSlugs: ["nioxin-system-kit", "nizoral-d-anti-dandruff-shampoo"],
   relatedGuides: [
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },
     { href: "/about-hair-growth/stages-hair-loss", label: "The stages of hair loss" },

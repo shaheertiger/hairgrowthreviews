@@ -24,6 +24,8 @@ import { divi } from "./divi";
 import { nutrafol } from "./nutrafol";
 import { wildGrowthHairOil } from "./wild-growth-hair-oil";
 import { mielleRosemaryMintOil } from "./mielle-rosemary-mint-oil";
+import { nioxinSystemKit } from "./nioxin-system-kit";
+import { baskAndLatherScalpStimulatorOil } from "./bask-and-lather-scalp-stimulator-oil";
 
 export const reviews = [
   biotopic,
@@ -52,4 +54,6 @@ export const reviews = [
   nutrafol,
   wildGrowthHairOil,
   mielleRosemaryMintOil,
+  baskAndLatherScalpStimulatorOil,
+  nioxinSystemKit,
 ];

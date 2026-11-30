@@ -4,9 +4,9 @@ export const bestDhtBlocker: RoundupData = {
   slug: "best-dht-blocker",
   hub: "Hair Growth & Hair Loss",
   crumb: "Best DHT Blocker",
-  metaTitle: "Best DHT Blocker (2026): 7 Picks Reviewed",
+  metaTitle: "Best DHT Blocker for Hair Loss (2026): 7 Picks Reviewed",
   metaDescription:
-    "DHT blocker reviews: NOW saw palmetto, Nizoral, Nutrafol, Ultrax Labs, PURA D'OR and Regenepure, the best OTC picks per type, ranked against finasteride.",
+    "Best DHT blocker for hair loss, men and women: NOW saw palmetto, Nizoral, Nutrafol, Ultrax Labs and Regenepure reviewed and ranked against finasteride.",
   h1: "The Best DHT Blocker You Can Buy Over the Counter, by Type",
   dek: "Over the counter, you can choose a pill, a shampoo, a seed oil or a multi-ingredient formula, each with its own strengths. Here is the best of each, how they compare with prescription finasteride, and how to combine them into a strong routine.",
   intro: [
@@ -434,6 +434,7 @@ export const bestDhtBlocker: RoundupData = {
   bottomLine:
     "The strongest DHT blocker for hair loss is prescription finasteride, so it is worth a conversation with a doctor. Over the counter, NOW Saw Palmetto Extract 320 mg is our top pick: the studied dose in one cheap softgel. Nizoral 1% ketoconazole is the best topical companion. Pumpkin seed oil and Nutrafol Men are great extras, and botanical shampoos make lovely daily washes. Pick one oral blocker and one ketoconazole shampoo, pair them with minoxidil, check with your doctor about blood thinners, pregnancy and PSA tests, and judge results over six to twelve months.",
   relatedRoundups: [
+    "best-pumpkin-seed-oil-capsules-for-hair-loss",
     "best-saw-palmetto-for-hair-loss",
     "best-dht-blocker-shampoo",
     "best-pumpkin-seed-oil-for-hair-loss",

@@ -269,6 +269,7 @@ export const pumpkinSeedOilVsSawPalmetto: QuestionData = {
     "how-long-does-minoxidil-take-to-work",
   ],
   relatedRoundups: [
+    "pumpkin-seed-oil-reviews",
     "best-pumpkin-seed-oil-for-hair-loss",
     "best-saw-palmetto-for-hair-loss",
     "best-dht-blocker",

@@ -345,6 +345,10 @@ export const bestRosemaryOilForHairGrowth: RoundupData = {
   ],
   faq: [
     {
+      q: "Is Bask & Lather's rosemary scalp oil a good alternative?",
+      a: "Bask & Lather's Scalp Stimulator Oil is a ready-to-use rosemary and mint blend in a grapeseed oil base, sold for about $12 for 2 fl oz when we checked. It suits people who want a pre-diluted scalp oil rather than mixing an essential oil themselves. Like Mielle's oil, it is a blend, so the rosemary content is lower than in the trial, and the growth wording on its listings goes beyond what the evidence shows. Our full review covers the oil and the rest of the line.",
+    },
+    {
       q: "What is the best rosemary oil for hair growth?",
       a: "If you are happy to dilute it yourself, Plant Therapy Rosemary Essential Oil is the best rosemary oil for hair growth thanks to its purity and batch documentation. If you would rather not mix anything, Kitsch Rosemary Oil is the best ready-to-use blend. Either way, rosemary is a promising, affordable addition to your routine.",
     },
@@ -375,7 +379,9 @@ export const bestRosemaryOilForHairGrowth: RoundupData = {
   ],
   bottomLine:
     "Rosemary oil is a promising, low-cost, drug-free scalp ritual with an encouraging trial behind it, and it pairs beautifully with minoxidil. Plant Therapy's pure oil is the best pick if you will dilute it yourself, and Kitsch's blend is the easiest ready-to-use option. Dilute properly, patch test, and give it at least six months.",
+  relatedReviewSlugs: ["bask-and-lather-scalp-stimulator-oil"],
   relatedRoundups: [
+    "best-pumpkin-seed-oil-for-hair-loss",
     "best-hair-growth-oil-for-men",
     "best-hair-oil-for-thinning-hair",
     "best-hair-growth-oil",

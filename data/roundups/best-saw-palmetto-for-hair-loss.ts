@@ -372,6 +372,9 @@ export const bestSawPalmettoForHairLoss: RoundupData = {
   bottomLine:
     "Saw palmetto is the best-evidenced herbal option for male pattern hair loss and a great natural alternative for men who prefer to avoid finasteride. Buy an extract at about 320 mg a day: NOW Saw Palmetto Extract 320 mg with Pumpkin Seed Oil is the best overall buy, and NOW's 160 mg extract is the cheapest per month. Pair it with minoxidil and give it six months.",
   relatedRoundups: [
+    "pumpkin-seed-oil-reviews",
+    "best-pumpkin-seed-oil-capsules-for-hair-loss",
+    "best-pumpkin-seed-oil-for-hair-loss",
     "best-saw-palmetto-shampoo",
     "best-dht-blocker-shampoo",
     "best-hair-growth-vitamins",

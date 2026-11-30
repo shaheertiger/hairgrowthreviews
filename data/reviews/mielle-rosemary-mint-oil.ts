@@ -145,6 +145,10 @@ export const mielleRosemaryMintOil: ReviewData = {
   ],
   faq: [
     {
+      q: "Mielle vs Bask & Lather: which rosemary oil is better?",
+      a: "Both are pre-mixed rosemary and mint scalp oils at a similar price, so the choice comes down to texture and base. Mielle's oil is built on soybean, castor and jojoba oils with biotin, a richer base, while Bask & Lather's Scalp Stimulator Oil lists cold-pressed grapeseed oil, a lighter carrier, which some people with finer or low-porosity hair may prefer. Neither has been tested in a hair growth trial as a finished product, so pick the one that feels better on your scalp and use it consistently.",
+    },
+    {
       q: "Does Mielle rosemary oil really work for hair growth?",
       a: "It works well as a conditioning scalp oil: it softens dry ends and makes scalp massage enjoyable. For growth, the evidence is indirect. A small 2015 trial found rosemary oil comparable to 2% minoxidil after six months in pattern hair loss, but Mielle's blend itself has never been tested, and it doesn't disclose how much rosemary it contains.",
     },
@@ -183,6 +187,6 @@ export const mielleRosemaryMintOil: ReviewData = {
     "Contains peppermint, eucalyptus and tea tree oils and menthol, which can irritate sensitive skin. Patch test first, avoid broken skin and eyes, and ask a doctor before use in pregnancy, while breastfeeding or on children.",
   affiliateUrl: "https://www.amazon.com/s?k=mielle+rosemary+mint+scalp+hair+strengthening+oil",
   asin: "B07N7PK9QK",
-  relatedSlugs: ["pura-dor-hair-loss-prevention-therapy-premium-organic-argan-oil-shampoo", "divi-scalp-serum", "vegamour-gro-hair-serum"],
+  relatedSlugs: ["bask-and-lather-scalp-stimulator-oil", "pura-dor-hair-loss-prevention-therapy-premium-organic-argan-oil-shampoo", "divi-scalp-serum", "vegamour-gro-hair-serum"],
   updatedDate: "November 2026",
 };

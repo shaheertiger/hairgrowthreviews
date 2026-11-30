@@ -364,6 +364,7 @@ export const bestViviscalAlternative: RoundupData = {
   bottomLine:
     "Viviscal's shark-and-oyster AminoMar complex rules it out for anyone with a fish or shellfish allergy or a vegan diet, but there are good alternatives. Nutrafol Women is the best overall swap for women, vegan, biotin-free and better studied at a higher price. Zhou Hairfluence, SugarbearPRO and VEGAMOUR GRO are affordable plant-based options, Nature's Bounty is the best value, and Sports Research biotin is the simplest basic. Whatever you choose, get a blood test first, read the label for hidden marine ingredients, and give it three to six months.",
   relatedRoundups: [
+    "best-pumpkin-seed-oil-for-hair-loss",
     "best-hair-growth-vitamins",
     "best-biotin-for-hair-growth",
     "best-iron-supplement-for-hair-loss",

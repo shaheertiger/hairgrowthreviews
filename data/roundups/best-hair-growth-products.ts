@@ -642,6 +642,7 @@ export const bestHairGrowthProducts: RoundupData = {
   bottomLine:
     "The best hair growth product for most people is 5% minoxidil: Men's or Women's Rogaine 5% Foam for the best tolerability, or Kirkland Signature 5% solution for the lowest price, because it is the only over-the-counter topical FDA-approved to regrow hair. Build around it with Nizoral ketoconazole shampoo, add an FDA-cleared laser like the iRestore Professional or weekly microneedling if you want a second mechanism, and use Toppik fibers for instant coverage while you wait. Round it out with supplements, serums and oils as supporting players, get bloodwork to choose the right nutrition products, see a dermatologist for patchy or unusual loss, and give any routine at least six months before judging it.",
   relatedRoundups: [
+    "best-pumpkin-seed-oil-for-hair-loss",
     "best-hair-growth-products-for-men",
     "best-hair-growth-products-for-women",
     "best-minoxidil-for-men",

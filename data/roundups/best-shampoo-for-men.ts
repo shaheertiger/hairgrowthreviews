@@ -368,6 +368,10 @@ export const bestShampooForMen: RoundupData = {
   ],
   faq: [
     {
+      q: "What else belongs in a basic men's hair care routine?",
+      a: "A shampoo you like, a conditioner if your hair is longer than a buzz cut, and one styling product that suits your hair type cover most needs. Our guide to the best hair products for men ranks a shampoo, conditioner, pomade, clay and more in one place, so you can build the rest of the routine around the shampoo you pick here.",
+    },
+    {
       q: "What is the best shampoo for men?",
       a: "For most men, the best shampoo is American Crew Daily Cleansing Shampoo. It removes oil and styling products thoroughly, is gentle enough for daily use and is easy to find. Choose Head & Shoulders if you have dandruff, Brickell if your scalp is dry, and Every Man Jack 2-in-1 for value.",
     },

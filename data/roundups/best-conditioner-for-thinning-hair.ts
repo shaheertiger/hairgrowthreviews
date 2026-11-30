@@ -399,6 +399,7 @@ export const bestConditionerForThinningHair: RoundupData = {
   ],
   bottomLine:
     "The best conditioner for thinning hair protects fragile strands without flattening them. Nioxin System 2 is our top pick for natural hair with visible thinning, Living Proof Full is the best silicone-free and color-safe option, and OGX Thick & Full is the best budget buy. Apply it to the ends, not the roots, and pair it with minoxidil if you are also treating thinning.",
+  relatedReviewSlugs: ["nioxin-system-kit"],
   relatedRoundups: [
     "best-shampoo-for-thinning-hair",
     "best-hair-thickening-products",

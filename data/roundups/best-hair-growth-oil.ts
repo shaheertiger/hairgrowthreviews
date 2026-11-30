@@ -375,6 +375,7 @@ export const bestHairGrowthOil: RoundupData = {
   bottomLine:
     "Hair oils are worth buying for what they do well: protecting hair from breakage, conditioning a dry scalp and making massage a pleasant habit. Mielle Rosemary Mint Oil is the best all-round pick, and Sky Organics castor oil is the best value for dry, thick hair. For pattern hair loss, pair your favorite oil with minoxidil for a complete routine.",
   relatedRoundups: [
+    "batana-oil-reviews",
     "best-hair-growth-oil-for-men",
     "best-hair-oil-for-thinning-hair",
     "best-rosemary-oil-for-hair-growth",
@@ -395,7 +396,7 @@ export const bestHairGrowthOil: RoundupData = {
     "best-emu-oil-for-hair",
     "best-olive-oil-for-hair",
   ],
-  relatedReviewSlugs: ["just-natural-hair-growth-treatment"],
+  relatedReviewSlugs: ["bask-and-lather-scalp-stimulator-oil", "just-natural-hair-growth-treatment"],
   relatedGuides: [
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },
     { href: "/find-a-treatment/supplements", label: "Hair growth supplements: what the evidence shows" },

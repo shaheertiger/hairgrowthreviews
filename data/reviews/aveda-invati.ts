@@ -183,6 +183,10 @@ export const avedaInvati: ReviewData = {
       a: "Invati is a cosmetic scalp serum, not a regrowth drug. Aveda's claims are about less hair loss from breakage and hair that looks and feels thicker; its consumer test of the Ultra Advanced Light system had 103 women use the four steps for 4 weeks. For regrowth of pattern hair loss, minoxidil is the proven option, and the two can be used together.",
     },
     {
+      q: "Is there an Aveda hair growth spray?",
+      a: "When people search for an Aveda hair growth spray, they almost always mean this product: the Invati scalp revitalizer, the leave-in that Aveda applies straight to the scalp as step three of its thinning-hair system. Aveda does not sell it as a hair growth drug. Its claims are about less hair loss from breakage and hair that looks thicker, so read it as a cosmetic scalp treatment. If you want a spray or foam that is proven to regrow hair, that is minoxidil, and our Aveda Invati alternatives guide compares cheaper scalp serums if the price is the sticking point.",
+    },
+    {
       q: "Is Invati good for pattern hair loss?",
       a: "It's built for breakage-related thinning. If DHT-driven pattern thinning is your primary concern, pair Invati with minoxidil or a dedicated DHT-blocker, which target the follicle, while Invati strengthens hair and supports the scalp.",
     },

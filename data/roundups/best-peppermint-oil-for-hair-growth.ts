@@ -372,7 +372,7 @@ export const bestPeppermintOilForHairGrowth: RoundupData = {
     "best-tea-tree-oil-for-hair",
     "best-hair-growth-products",
   ],
-  relatedReviewSlugs: ["mielle-rosemary-mint-oil"],
+  relatedReviewSlugs: ["bask-and-lather-scalp-stimulator-oil", "mielle-rosemary-mint-oil"],
   relatedGuides: [
     { href: "/does-scalp-massage-help-hair-growth", label: "Does scalp massage help hair growth?" },
     { href: "/how-to-use-rosemary-oil-for-hair-growth", label: "How to use rosemary oil for hair growth" },

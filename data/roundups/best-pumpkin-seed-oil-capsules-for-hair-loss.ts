@@ -387,7 +387,7 @@ export const bestPumpkinSeedOilCapsulesForHairLoss: RoundupData = {
     },
     {
       q: "Is pumpkin seed oil with saw palmetto better?",
-      a: "Not necessarily. Combination softgels are convenient, but they often contain only a small amount of saw palmetto. If you want both at studied doses, a 1,000 mg pumpkin seed oil softgel plus a separate 320 mg saw palmetto softgel is clearer and easier to adjust.",
+      a: "Not necessarily. Combination softgels are convenient, but they often contain only a small amount of saw palmetto. If you want both at studied doses, a 1,000 mg pumpkin seed oil softgel plus a separate 320 mg saw palmetto softgel is clearer and easier to adjust. If you are weighing a branded combo such as Everly, Glov or Bloom & Bond, our pumpkin seed oil reviews check each one's dose and seller.",
     },
     {
       q: "Do pumpkin seed oil capsules have side effects?",
@@ -401,6 +401,7 @@ export const bestPumpkinSeedOilCapsulesForHairLoss: RoundupData = {
   bottomLine:
     "Pumpkin seed oil capsules are the form behind the 2014 hair trial, and the best ones are simple: 1,000 mg of cold-pressed oil per softgel with nothing added. Take one a day with food for six months. NOW's 200-count bottle covers that period in one purchase, Nature's Way is the easy first bottle, and combination softgels are only worth it when every dose is stated.",
   relatedRoundups: [
+    "pumpkin-seed-oil-reviews",
     "best-pumpkin-seed-oil-for-hair-loss",
     "best-saw-palmetto-for-hair-loss",
     "best-dht-blocker",

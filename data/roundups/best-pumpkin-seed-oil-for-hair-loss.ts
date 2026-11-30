@@ -386,10 +386,15 @@ export const bestPumpkinSeedOilForHairLoss: RoundupData = {
       q: "How long does pumpkin seed oil take to work?",
       a: "Give it about six months. The trial measured results after 24 weeks, and hair grows in slow cycles. Take photos before starting and every two months in the same lighting. At six months, compare your photos to see how it is working for you.",
     },
+    {
+      q: "Is Everly pumpkin seed oil legit?",
+      a: "Everly is a pumpkin seed oil with saw palmetto softgel that took off on social media, and the name now appears under several different brand storefronts on Amazon, at different prices. None of them has its own hair trial. Before you buy, check who sells the bottle and read the supplement facts panel for the mg of pumpkin seed oil and saw palmetto per serving. Our brand-by-brand pumpkin seed oil reviews compare Everly with Glov, Bloom & Bond and the plain softgels we rank here.",
+    },
   ],
   bottomLine:
     "Pumpkin seed oil is a gentle, low-risk supplement with an encouraging trial behind it, and one of the easiest natural additions to a hair routine. NOW Pumpkin Seed Oil 1000 mg softgels match the studied form at the best value. Use it on its own or alongside minoxidil, and judge results at six months.",
   relatedRoundups: [
+    "pumpkin-seed-oil-reviews",
     "best-hair-growth-oil-for-men",
     "best-pumpkin-seed-oil-capsules-for-hair-loss",
     "best-saw-palmetto-for-hair-loss",

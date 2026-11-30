@@ -397,7 +397,9 @@ export const bestBlackHairCareProducts: RoundupData = {
   ],
   bottomLine:
     "The best Black hair care routine is built around moisture, gentle handling and protecting the ends, because breakage, not slow growth, is what holds length back. SheaMoisture's Jamaican Black Castor Oil Leave-In is the best all-round pick, Aunt Jackie's Quench is the best value, and Aphogee is the fix for breakage. Add a scalp oil like Mielle's for a refreshing ritual, and see a dermatologist early for thinning at the crown or edges.",
+  relatedReviewSlugs: ["bask-and-lather-scalp-stimulator-oil"],
   relatedRoundups: [
+    "batana-oil-reviews",
     "best-hair-products-for-curly-hair",
     "best-rosemary-oil-for-hair-growth",
     "best-hair-treatment-for-damaged-hair",

@@ -395,6 +395,7 @@ export const bestHairTreatmentForDamagedHair: RoundupData = {
   bottomLine:
     "The best hair treatment for damaged hair matches the damage you have. K18 is the best all-round choice for chemical and heat damage, Olaplex N°.3PLUS is the classic for bleached hair, and L'Oreal's Bond Repair+ gives you bond repair for much less. Add a moisturizing mask for dryness, cut back on heat, and trim the ends that are past saving.",
   relatedRoundups: [
+    "best-shampoo-for-dry-damaged-hair",
     "best-hair-care-products-for-women",
     "best-black-hair-care-products",
     "best-hair-products-for-curly-hair",

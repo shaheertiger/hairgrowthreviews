@@ -407,6 +407,9 @@ export const bestHairGrowthVitamins: RoundupData = {
   bottomLine:
     "The best hair growth vitamin is the one that fixes your actual shortfall, so start with blood work. If ferritin or vitamin D is low, an inexpensive single nutrient like Thorne iron or Nature Made D3 is the smartest buy. If you want a branded formula, Nutrafol Women has the strongest research and Viviscal offers the best value, and both pair beautifully with proven treatments.",
   relatedRoundups: [
+    "pumpkin-seed-oil-reviews",
+    "best-pumpkin-seed-oil-capsules-for-hair-loss",
+    "best-pumpkin-seed-oil-for-hair-loss",
     "best-saw-palmetto-for-hair-loss",
     "best-postpartum-hair-loss-products",
     "best-hair-growth-products-for-women",

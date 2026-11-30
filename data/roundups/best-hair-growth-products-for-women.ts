@@ -401,6 +401,8 @@ export const bestHairGrowthProductsForWomen: RoundupData = {
   bottomLine:
     "The best hair growth products for women start with finding the cause, then Women's Rogaine 5% Foam for female pattern thinning. Add an FDA-cleared laser cap or a supplement like Nutrafol for extra support. Use a volumizing shampoo, a scalp massager and a root cover-up to make hair look fuller while treatment takes months to work.",
   relatedRoundups: [
+    "best-aveda-invati-alternative",
+    "best-pumpkin-seed-oil-for-hair-loss",
     "best-minoxidil-for-women",
     "best-hair-growth-vitamins",
     "best-laser-cap-for-hair-growth",
@@ -408,7 +410,7 @@ export const bestHairGrowthProductsForWomen: RoundupData = {
     "best-rosemary-oil-for-hair-growth",
     "best-postpartum-hair-loss-products",
   ],
-  relatedReviewSlugs: ["nutrafol", "viviscal-extra-strength-hair-nutrient-tablets", "aveda-invati-scalp-revitalizer", "vegamour-gro-hair-serum"],
+  relatedReviewSlugs: ["nioxin-system-kit", "nutrafol", "viviscal-extra-strength-hair-nutrient-tablets", "aveda-invati-scalp-revitalizer", "vegamour-gro-hair-serum"],
   relatedGuides: [
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },
     { href: "/find-a-treatment/supplements", label: "Hair growth supplements: what the evidence shows" },

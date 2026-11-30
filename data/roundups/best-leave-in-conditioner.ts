@@ -404,6 +404,7 @@ export const bestLeaveInConditioner: RoundupData = {
   bottomLine:
     "Choose a leave-in by hair type before brand. It's a 10 Miracle Leave-In Lite is the best all-round pick for fine to medium hair, Olaplex No.6 is worth the money for bleached or heat-damaged hair, and SheaMoisture or Knot Today serve thick, curly and coily hair best. Keep it on the lengths, use less than you think, and enjoy softer hair with less breakage.",
   relatedRoundups: [
+    "best-shampoo-for-dry-damaged-hair",
     "best-conditioner-for-thinning-hair",
     "best-hair-products-for-curly-hair",
     "best-heat-protectant-spray",

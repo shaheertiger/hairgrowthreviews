@@ -402,6 +402,7 @@ export const bestHairThickeningProducts: RoundupData = {
   bottomLine:
     "The best hair thickening products make fine hair look fuller by lifting and separating it, and technique matters as much as the bottle. Bumble and bumble Thickening Full Form Soft Mousse is the best all-rounder, SexyHair Big Root Pump Plus gives the most lift for the money, and Living Proof Full suits fine, frizzy hair. Remember they are cosmetic: if you are losing hair, pair them with a real treatment.",
   relatedRoundups: [
+    "best-aveda-invati-alternative",
     "best-hair-fibers-for-thinning-hair",
     "best-shampoo-for-thinning-hair",
     "best-conditioner-for-thinning-hair",
@@ -409,7 +410,7 @@ export const bestHairThickeningProducts: RoundupData = {
     "best-hair-products-for-men",
     "best-minoxidil-for-women",
   ],
-  relatedReviewSlugs: ["ultrax-labs-hair-lush", "aveda-invati-scalp-revitalizer"],
+  relatedReviewSlugs: ["nioxin-system-kit", "ultrax-labs-hair-lush", "aveda-invati-scalp-revitalizer"],
   relatedGuides: [
     { href: "/about-hair-growth/stages-hair-loss", label: "Stages of hair loss: where are you?" },
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },

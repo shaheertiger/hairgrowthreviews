@@ -358,6 +358,10 @@ export const bestPomadeForThinHair: RoundupData = {
   ],
   faq: [
     {
+      q: "What other men's hair products help thin hair look fuller?",
+      a: "A volumizing shampoo, a light conditioner and a thickening spray or texture powder all help, as long as each one is light. Our roundup of the best hair products for men compares shampoos, conditioners and stylers by hair type if you want to build a full routine around the pomade you choose here.",
+    },
+    {
       q: "What is the best pomade for thin hair?",
       a: "Baxter of California Clay Pomade is our best overall pick because its matte finish and strong hold let a tiny amount add texture and lift without shine. American Crew Fiber is best for messy, textured styles, and Redken Brews Cream Pomade is best for very fine hair that needs a lighter hold.",
     },

@@ -428,6 +428,7 @@ export const bestSulfateFreeShampoo: RoundupData = {
   bottomLine:
     "Going sulfate-free is about comfort, not safety: it suits dry, curly, processed and sensitive hair, and oily scalps may not need it at all. Kristin Ess The One Signature Shampoo is the best place to start for most people. Choose OGX on a budget, Pureology Hydrate for very dry hair, Olaplex N°.4 for bleached hair and SheaMoisture for curls, and clarify every few weeks.",
   relatedRoundups: [
+    "best-shampoo-for-dry-damaged-hair",
     "best-shampoo-for-color-treated-hair",
     "best-hair-products-for-curly-hair",
     "best-shampoo-for-itchy-scalp",

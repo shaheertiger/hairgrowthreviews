@@ -409,6 +409,7 @@ export const bestCastorOilForHairGrowth: RoundupData = {
   ],
   bottomLine:
     "Castor oil is an affordable, effective sealing oil that helps you keep the length you grow. Sky Organics Organic Castor Oil is the best all-round bottle, Majestic Pure is the value organic pick, and Tropic Isle Living is the JBCO to choose. Dilute it, use it before washing, keep it out of your eyes, and pair it with minoxidil if you are treating thinning.",
+  relatedReviewSlugs: ["bask-and-lather-scalp-stimulator-oil"],
   relatedRoundups: [
     "best-hair-growth-oil",
     "best-batana-oil",
