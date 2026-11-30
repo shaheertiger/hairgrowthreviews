@@ -423,6 +423,7 @@ export const bestHairTopperForThinningHair: RoundupData = {
   ],
   bottomLine:
     "The best hair topper is the one that matches the size of your thinning, the shade of your hair and the gentleness your hair needs. The Jon Renau Top Smart 12\" is the safest all-round choice; the EasiHair easiPart suits a widening part; and human-hair options from starluck and Topunique bring styling freedom for less. Wear it gently, and treat the cause underneath.",
+  relatedReviewSlugs: ["toppik-hair-building-fibers"],
   relatedRoundups: [
     "best-hair-fibers-for-thinning-hair",
     "best-hair-growth-products-for-women",

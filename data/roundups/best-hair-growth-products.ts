@@ -654,7 +654,7 @@ export const bestHairGrowthProducts: RoundupData = {
     "best-derma-roller-for-hair-growth",
     "best-hair-fibers-for-thinning-hair",
   ],
-  relatedReviewSlugs: ["nizoral-d-anti-dandruff-shampoo", "viviscal-extra-strength-hair-nutrient-tablets", "aveda-invati-scalp-revitalizer"],
+  relatedReviewSlugs: ["kirkland-minoxidil", "nizoral-d-anti-dandruff-shampoo", "viviscal-extra-strength-hair-nutrient-tablets", "aveda-invati-scalp-revitalizer"],
   relatedGuides: [
     { href: "/the-hgr-regimen", label: "The HGR Regimen: combining treatments" },
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },

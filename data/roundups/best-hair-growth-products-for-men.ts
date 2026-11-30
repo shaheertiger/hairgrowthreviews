@@ -420,7 +420,7 @@ export const bestHairGrowthProductsForMen: RoundupData = {
     "best-saw-palmetto-for-hair-loss",
     "best-hair-fibers-for-thinning-hair",
   ],
-  relatedReviewSlugs: ["nizoral-d-anti-dandruff-shampoo", "tangl-hair-loss-treatment", "nutrafol"],
+  relatedReviewSlugs: ["kirkland-minoxidil", "nizoral-d-anti-dandruff-shampoo", "tangl-hair-loss-treatment", "nutrafol"],
   relatedGuides: [
     { href: "/the-hgr-regimen", label: "The HGR Regimen: combining treatments" },
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },

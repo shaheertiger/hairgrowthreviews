@@ -27,6 +27,10 @@ import { mielleRosemaryMintOil } from "./mielle-rosemary-mint-oil";
 import { nioxinSystemKit } from "./nioxin-system-kit";
 import { baskAndLatherScalpStimulatorOil } from "./bask-and-lather-scalp-stimulator-oil";
 
+import { keraniqueHairRegrowthTreatment } from "./keranique-hair-regrowth-treatment";
+import { toppikHairBuildingFibers } from "./toppik-hair-building-fibers";
+import { bondiBoostHgShampoo } from "./bondi-boost-hg-shampoo";
+import { kirklandMinoxidil } from "./kirkland-minoxidil";
 export const reviews = [
   biotopic,
   amplixin,
@@ -56,4 +60,8 @@ export const reviews = [
   mielleRosemaryMintOil,
   baskAndLatherScalpStimulatorOil,
   nioxinSystemKit,
+  keraniqueHairRegrowthTreatment,
+  toppikHairBuildingFibers,
+  bondiBoostHgShampoo,
+  kirklandMinoxidil,
 ];

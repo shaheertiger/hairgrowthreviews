@@ -398,6 +398,7 @@ export const bestMinoxidilFoam: RoundupData = {
   ],
   bottomLine:
     "The best minoxidil foam is a 5% foam you will use every day, from a seller you can trust. Men's Rogaine 5% Foam is the benchmark, Kirkland and Amazon Basics deliver the same drug for less, and Women's Rogaine 5% Foam once a day is the easiest option for women. Apply it to a dry scalp, push through the early shed, and give it four to six months before you judge.",
+  relatedReviewSlugs: ["kirkland-minoxidil"],
   relatedRoundups: [
     "best-minoxidil-for-men",
     "best-minoxidil-for-women",

@@ -370,6 +370,10 @@ export const bestHairGrowthProductsForWomen: RoundupData = {
   ],
   faq: [
     {
+      q: "Does Keranique work for women's thinning hair?",
+      a: "Keranique's regrowth product works because it is 2% minoxidil, the FDA-approved over-the-counter treatment for women. Its shampoos, conditioners and boosters are cosmetic products that make hair look fuller but do not regrow it. Our Keranique review covers the cost against generic minoxidil, the early shedding and how long to give it.",
+    },
+    {
       q: "What is the best hair growth product for women?",
       a: "For female pattern hair loss, the best hair growth product for women is Women's Rogaine 5% Minoxidil Foam. Minoxidil is the only over-the-counter drug the FDA has approved to regrow hair in women, and the foam needs only one application a day. Rule out medical causes such as low iron or thyroid problems first.",
     },
@@ -410,7 +414,7 @@ export const bestHairGrowthProductsForWomen: RoundupData = {
     "best-rosemary-oil-for-hair-growth",
     "best-postpartum-hair-loss-products",
   ],
-  relatedReviewSlugs: ["nioxin-system-kit", "nutrafol", "viviscal-extra-strength-hair-nutrient-tablets", "aveda-invati-scalp-revitalizer", "vegamour-gro-hair-serum"],
+  relatedReviewSlugs: ["keranique-hair-regrowth-treatment", "nioxin-system-kit", "nutrafol", "viviscal-extra-strength-hair-nutrient-tablets", "aveda-invati-scalp-revitalizer", "vegamour-gro-hair-serum"],
   relatedGuides: [
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },
     { href: "/find-a-treatment/supplements", label: "Hair growth supplements: what the evidence shows" },

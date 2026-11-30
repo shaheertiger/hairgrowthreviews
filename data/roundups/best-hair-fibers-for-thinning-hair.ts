@@ -402,6 +402,7 @@ export const bestHairFibersForThinningHair: RoundupData = {
   ],
   bottomLine:
     "Hair fibers are the fastest way to make thinning hair look full, as long as you have some hair for them to cling to. Toppik Hair Building Fibers are the best overall, Boldify is the best value, and Caboki suits wool sensitivity and graying hair. Whatever you choose, match the shade carefully, add a holding spray, and use fibers as a bridge while real treatment works.",
+  relatedReviewSlugs: ["toppik-hair-building-fibers"],
   relatedRoundups: [
     "best-hair-thickening-products",
     "best-shampoo-for-thinning-hair",

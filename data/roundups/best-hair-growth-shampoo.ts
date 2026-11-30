@@ -365,6 +365,10 @@ export const bestHairGrowthShampoo: RoundupData = {
   ],
   faq: [
     {
+      q: "Is Bondi Boost HG shampoo worth it for thinning hair?",
+      a: "Bondi Boost's HG Anti-Thinning Shampoo is a reasonable thickening shampoo with rosemary, Procapil and Redensyl, at about $19 to $24 when we checked. Like every shampoo here, it can make thin hair look fuller and keep the scalp clean, but it is not a regrowth treatment. Our Bondi Boost review covers what each ingredient can and cannot do; for real regrowth, pair any shampoo with minoxidil.",
+    },
+    {
       q: "What is the best hair growth shampoo?",
       a: "For most people, the best hair growth shampoo is Mielle Rosemary Mint Biotin Strengthening Shampoo: gentle, inexpensive and suitable for men, women and textured hair. Plantur 39 is the best choice for women and hims Thick Fix for men. For regrowth, pair any of them with minoxidil.",
     },
@@ -408,7 +412,7 @@ export const bestHairGrowthShampoo: RoundupData = {
     "best-rice-water-shampoo",
     "best-ginger-shampoo",
   ],
-  relatedReviewSlugs: ["nizoral-d-anti-dandruff-shampoo"],
+  relatedReviewSlugs: ["bondi-boost-hg-shampoo", "nizoral-d-anti-dandruff-shampoo"],
   relatedGuides: [
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },
     { href: "/about-hair-growth/hair-loss-cycle", label: "The hair growth cycle explained" },

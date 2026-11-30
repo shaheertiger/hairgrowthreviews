@@ -349,6 +349,10 @@ export const bestRosemaryShampooForHairGrowth: RoundupData = {
   ],
   faq: [
     {
+      q: "Is Bondi Boost a good rosemary shampoo?",
+      a: "Bondi Boost's HG Anti-Thinning Shampoo pairs rosemary with Procapil and Redensyl in a sulfate-free formula, and it cost about $19 to $24 when we checked. It is a pleasant thickening shampoo, but the evidence for those added ingredients comes mostly from their makers, and a rinse-off shampoo keeps rosemary on the scalp for only a few minutes. Our full Bondi Boost review covers the shampoo and the rest of its HG line.",
+    },
+    {
       q: "What is the best rosemary shampoo for hair growth?",
       a: "Mielle Organics Rosemary Mint Biotin Strengthening Shampoo is our best overall pick: a moisturizing, gentle rosemary and biotin shampoo that suits most hair types at a low price. Watermans Grow Me is best for thinning-looking hair, and Aveda Rosemary Mint is best for oily scalps.",
     },
@@ -379,6 +383,7 @@ export const bestRosemaryShampooForHairGrowth: RoundupData = {
   ],
   bottomLine:
     "A rosemary shampoo is the easiest, most enjoyable way to bring rosemary into your routine: it cleans the scalp, removes buildup and leaves hair stronger and fuller-looking with a fresh herbal scent. Mielle Rosemary Mint is the best choice for most people, Watermans Grow Me is the pick for thinning-looking hair, and Aveda is perfect for oily scalps. Pair yours with a good conditioner and a rosemary oil, stay consistent, and enjoy healthier-looking hair.",
+  relatedReviewSlugs: ["bondi-boost-hg-shampoo"],
   relatedRoundups: [
     "best-rosemary-oil-for-hair-growth",
     "best-hair-growth-shampoo",

@@ -404,6 +404,7 @@ export const bestPostpartumHairLossProducts: RoundupData = {
   ],
   bottomLine:
     "Postpartum hair loss is temporary, and the best products help you look and feel great while your hair recovers. Living Proof Full Shampoo is our top pick for fuller-looking hair, and Color Wow Root Cover Up hides thin temples and parts instantly. Add gentle tools and loose clips, check with your doctor before using minoxidil or hair supplements while breastfeeding, and see a doctor if shedding lasts past a year.",
+  relatedReviewSlugs: ["keranique-hair-regrowth-treatment"],
   relatedRoundups: [
     "best-hair-growth-vitamins",
     "best-minoxidil-for-women",

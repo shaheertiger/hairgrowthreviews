@@ -372,6 +372,10 @@ export const bestMinoxidilForWomen: RoundupData = {
   ],
   faq: [
     {
+      q: "Is Keranique worth it over generic minoxidil?",
+      a: "Keranique's Hair Regrowth Treatment is 2% minoxidil, the same approved drug and strength as Women's Rogaine 2% and generic 2% solutions, sold with a spray or dropper applicator. It works the same way, but it cost more per month than a generic bottle when we checked. Our Keranique review compares the cost per month and explains which of its shampoos and boosters are cosmetic rather than regrowth products.",
+    },
+    {
       q: "What is the best minoxidil for women?",
       a: "For most women, Women's Rogaine 5% Foam is the best minoxidil because it is used once a day, contains no propylene glycol and dries quickly. If cost matters most, Kirkland Signature 5% Foam for Women delivers the same drug at the same strength for noticeably less per month.",
     },
@@ -402,6 +406,7 @@ export const bestMinoxidilForWomen: RoundupData = {
   ],
   bottomLine:
     "Every product here contains the same FDA-approved drug, so the best minoxidil for women is the one you will use consistently for years. Women's Rogaine 5% Foam is the easiest to live with thanks to once-daily dosing and a propylene glycol-free formula. Once you know foam suits you, Kirkland's women's foam delivers the same drug for less. Avoid minoxidil during pregnancy and breastfeeding.",
+  relatedReviewSlugs: ["keranique-hair-regrowth-treatment"],
   relatedRoundups: [
     "best-minoxidil-foam",
     "best-minoxidil-for-men",

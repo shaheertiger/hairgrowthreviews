@@ -411,7 +411,7 @@ export const bestMinoxidilForMen: RoundupData = {
     "best-ketoconazole-shampoo",
     "best-laser-cap-for-hair-growth",
   ],
-  relatedReviewSlugs: ["hydrobrush", "tangl-hair-loss-treatment"],
+  relatedReviewSlugs: ["kirkland-minoxidil", "hydrobrush", "tangl-hair-loss-treatment"],
   relatedGuides: [
     { href: "/find-a-treatment/minoxidil-rogaine", label: "Minoxidil & Rogaine: the complete guide" },
     { href: "/the-hgr-regimen", label: "The HGR Regimen: combining treatments" },
