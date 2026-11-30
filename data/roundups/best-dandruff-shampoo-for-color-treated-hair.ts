@@ -381,6 +381,7 @@ export const bestDandruffShampooForColorTreatedHair: RoundupData = {
   bottomLine:
     "You do not have to choose between a clear scalp and your color. Start with a gentle pyrithione zinc shampoo like CeraVe or Head & Shoulders BARE, step up to Nizoral ketoconazole twice a week if needed, and keep selenium sulfide for darker shades only. Lather on the scalp, rinse cool, condition the lengths and read every label.",
   relatedRoundups: [
+    "best-selenium-sulfide-shampoo",
     "best-dandruff-shampoo",
     "best-ketoconazole-shampoo",
     "best-shampoo-for-color-treated-hair",

@@ -391,6 +391,9 @@ export const bestShampooForItchyScalp: RoundupData = {
   bottomLine:
     "An itchy scalp is a symptom, so match the shampoo to the cause. CeraVe Hydrating Anti-Dandruff is the best starting point because dandruff is the most common culprit. Choose Vanicream if your products may be to blame, MG217 coal tar for psoriasis and Nizoral Psoriasis for thick scale. If four weeks brings no relief, or itch comes with hair loss, see a dermatologist.",
   relatedRoundups: [
+    "best-salicylic-acid-shampoo",
+    "best-coal-tar-shampoo",
+    "best-selenium-sulfide-shampoo",
     "best-ketoconazole-shampoo",
     "best-shampoo-for-oily-hair",
     "best-sulfate-free-shampoo",

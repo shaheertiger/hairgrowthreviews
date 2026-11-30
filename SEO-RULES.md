@@ -195,6 +195,15 @@ Cluster pieces still missing (check `data/` first; someone may have shipped one)
 
 ## 5. Log
 
+- 2026-11-30 (round 2): Bing keyword research (GetKeyword/GetRelatedKeywords, US, 90 days). Added:
+  - Scalp-ingredient shampoo guides under the dandruff and itchy scalp pillars: `/best-selenium-sulfide-shampoo` (selenium sulfide shampoo 1,081, selenium shampoo 282, selsun blue ingredients 235), `/best-coal-tar-shampoo` (1,000, tar shampoo 385), `/best-salicylic-acid-shampoo` (755).
+  - Brand reviews: `/reviews/keranique-hair-regrowth-treatment` (keranique 991, hair products 781), `/reviews/toppik-hair-building-fibers` (toppik 702, hair fibers 658; feeds the hair fibers winner), `/reviews/bondi-boost-hg-shampoo` (971), `/reviews/kirkland-minoxidil` (295).
+  - Zero Bing impressions, skipped: neem, grapeseed, avocado, sesame, lavender, rosehip, fenugreek, hibiscus, sea moss, charcoal, black seed shampoo, castor shampoo, Sugarbear, Olly, Folexin, Provillus, Lipogaine.
+  - **Interlinking fixes:**
+    - FAQ answers were never autolinked, so the "add an FAQ so the autolink fires" step did nothing. They now get their own 4-link budget, sharing the page's used targets (Markdown copies mirror it).
+    - 9 rules (olive oil, tea tree, iron, vitamin D, postpartum, seborrheic dermatitis, dandruff, black seed, amla) now send the first mention to the buying guide, with the question post as the fallback (dandruff shampoo 47 → 89 in-body links, tea tree oil 4 → 19, olive oil 8 → 22).
+    - Paragraphs carrying in-text links: 2,419 → 3,052.
+  - All checks passed.
 - 2026-11-30: `npm run bing` (90 days): 214 clicks / 6,846 impressions (166 / 5,177 on 11-27), 78 of 292 pages seen. Clusters: batana 79 clicks (2 pages), brand reviews 33, pumpkin seed 29 (1 page). Bing daily clicks: 10-12 on Nov 23-26, then 6 and 3 on Nov 27-28. Re-check before acting. Pumpkin seed winner impressions fell from ~30/week to 5-7/week at the same position. The capsules spin-off targets its top clicked query ("best pumpkin seed oil capsules for hair loss"), so watch for cannibalisation. Vercel Nov 23-30: DuckDuckGo 102 visitors, Bing 67 (exports in `data/vercel/`).
   - **Winners:** GetPageStats weekly buckets. Joined (2+ weeks with clicks, titles frozen as they stand): `/best-hair-growth-oil`, `/best-hair-brush-for-thinning-hair`, Nizoral A-D review, `/how-long-does-minoxidil-take-to-work`, `/best-shampoo-for-dry-damaged-hair`, `/best-scalp-massager`, `/best-hair-products-for-men`, `/best-hair-fibers-for-thinning-hair`. Left: Viviscal review (last click in the week of 10-30, 0 clicks for 4 weeks).
   - **Bing keyword research** (GetKeyword/GetRelatedKeywords, US, 90 days): everly pumpkin seed oil 3,294 (+ softgels 690, reviews 551), pumpkin seed oil with saw palmetto 1,404, glove pumpkin seed oil 629, bloom and bond pumpkin seed oil 509; bask and lather 4,978 (+ hair products 2,063, reviews 550); nioxin shampoo 2,219 (+ system 2 465, shampoo and conditioner 426); aveda hair growth spray 1,734.

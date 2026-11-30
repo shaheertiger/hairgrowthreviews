@@ -122,6 +122,9 @@ import { bestRoundBrushForFineHair } from "./best-round-brush-for-fine-hair";
 import { bestHairBonnetForSleeping } from "./best-hair-bonnet-for-sleeping";
 import { batanaOilReviews } from "./batana-oil-reviews";
 import { pumpkinSeedOilReviews } from "./pumpkin-seed-oil-reviews";
+import { bestSeleniumSulfideShampoo } from "./best-selenium-sulfide-shampoo";
+import { bestCoalTarShampoo } from "./best-coal-tar-shampoo";
+import { bestSalicylicAcidShampoo } from "./best-salicylic-acid-shampoo";
 import { bestPumpkinSeedOilCapsulesForHairLoss } from "./best-pumpkin-seed-oil-capsules-for-hair-loss";
 import { blackFridayHairToolDeals } from "./black-friday-hair-tool-deals";
 import { bestBatanaOilShampooAndConditioner } from "./best-batana-oil-shampoo-and-conditioner";
@@ -223,6 +226,9 @@ export const roundups: RoundupData[] = [
   bestBatanaOil,
   batanaOilReviews,
   pumpkinSeedOilReviews,
+  bestSeleniumSulfideShampoo,
+  bestCoalTarShampoo,
+  bestSalicylicAcidShampoo,
   bestBatanaOilShampooAndConditioner,
   bestBatanaOilPaste,
   bestBatanaOilSerum,

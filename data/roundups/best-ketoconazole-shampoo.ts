@@ -396,6 +396,9 @@ export const bestKetoconazoleShampoo: RoundupData = {
   bottomLine:
     "Nizoral 1% is the best ketoconazole shampoo you can buy without a prescription: proven for dandruff and a low-cost, low-risk add-on to a hair loss routine. Start with the 7-ounce bottle, move to the 14-ounce size for value, and use it two or three times a week with a few minutes of contact time. Rotate in selenium sulfide or zinc pyrithione for stubborn flakes, and keep minoxidil at the center of any regrowth plan.",
   relatedRoundups: [
+    "best-salicylic-acid-shampoo",
+    "best-coal-tar-shampoo",
+    "best-selenium-sulfide-shampoo",
     "best-dht-blocker-shampoo",
     "best-hair-growth-shampoo",
     "best-minoxidil-for-men",

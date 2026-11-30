@@ -163,7 +163,7 @@ export const doesDandruffCauseHairLoss: QuestionData = {
     "does-hard-water-cause-hair-loss",
     "does-dry-shampoo-cause-hair-loss",
   ],
-  relatedRoundups: ["best-ketoconazole-shampoo", "best-shampoo-for-itchy-scalp", "best-shampoo-for-thinning-hair", "best-minoxidil-for-men"],
+  relatedRoundups: ["best-ketoconazole-shampoo", "best-shampoo-for-itchy-scalp", "best-selenium-sulfide-shampoo", "best-coal-tar-shampoo", "best-salicylic-acid-shampoo", "best-shampoo-for-thinning-hair", "best-minoxidil-for-men"],
   relatedGuides: [
     { href: "/about-hair-growth/hair-loss-cycle", label: "The hair growth cycle, explained" },
     { href: "/about-hair-growth/stages-hair-loss", label: "Stages of hair loss: where are you?" },

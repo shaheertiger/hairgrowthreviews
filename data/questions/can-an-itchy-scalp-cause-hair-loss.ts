@@ -190,6 +190,8 @@ export const canAnItchyScalpCauseHairLoss: QuestionData = {
     "does-hard-water-cause-hair-loss",
   ],
   relatedRoundups: [
+    "best-coal-tar-shampoo",
+    "best-salicylic-acid-shampoo",
     "best-shampoo-for-itchy-scalp",
     "best-dandruff-shampoo",
     "best-ketoconazole-shampoo",

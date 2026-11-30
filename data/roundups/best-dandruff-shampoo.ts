@@ -477,6 +477,9 @@ export const bestDandruffShampoo: RoundupData = {
   bottomLine:
     "The best dandruff shampoo is the one with the right active for your scalp. Nizoral's 1% ketoconazole is our top pick for most people and the natural choice if you are also thinning. Head & Shoulders Clinical Strength is the best selenium sulfide option for oily, recurring dandruff, CeraVe is the gentlest effective pick for a dry or sensitive scalp, and T/Sal or MG217 handle thick scale and psoriasis-type itch alongside an antifungal. Leave any of them on for three to five minutes, rotate classes rather than brands when results fade, and see a dermatologist if your scalp has not improved in four to six weeks.",
   relatedRoundups: [
+    "best-salicylic-acid-shampoo",
+    "best-coal-tar-shampoo",
+    "best-selenium-sulfide-shampoo",
     "best-ketoconazole-shampoo",
     "best-shampoo-for-itchy-scalp",
     "best-shampoo-for-oily-hair",
